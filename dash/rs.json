@@ -381,7 +381,7 @@
 "ticker": "XLK",
 "name": "Tech",
 "date": "2026-12-03",
-"rs": 88.35
+"rs": 88.36
 },
 {
 "ticker": "XLC",
@@ -765,7 +765,7 @@
 "ticker": "XLC",
 "name": "Communication",
 "date": "2026-12-03",
-"rs": 98.44
+"rs": 98.45
 },
 {
 "ticker": "XLI",
@@ -1149,7 +1149,7 @@
 "ticker": "XLI",
 "name": "Industrials",
 "date": "2026-12-03",
-"rs": 100.18
+"rs": 100.19
 },
 {
 "ticker": "XLE",
@@ -1533,7 +1533,7 @@
 "ticker": "XLE",
 "name": "Energy",
 "date": "2026-12-03",
-"rs": 110.39
+"rs": 110.42
 },
 {
 "ticker": "XLU",
@@ -1917,7 +1917,7 @@
 "ticker": "XLU",
 "name": "Utilities",
 "date": "2026-12-03",
-"rs": 104.97
+"rs": 104.98
 },
 {
 "ticker": "XLV",
@@ -2301,7 +2301,7 @@
 "ticker": "XLV",
 "name": "Health Care",
 "date": "2026-12-03",
-"rs": 123.3
+"rs": 123.31
 },
 {
 "ticker": "XLF",
@@ -2685,7 +2685,7 @@
 "ticker": "XLF",
 "name": "Financials",
 "date": "2026-12-03",
-"rs": 111.28
+"rs": 111.3
 },
 {
 "ticker": "XLRE",
@@ -3069,7 +3069,7 @@
 "ticker": "XLRE",
 "name": "Real Estate",
 "date": "2026-12-03",
-"rs": 102.46
+"rs": 102.47
 },
 {
 "ticker": "XLY",
@@ -3453,7 +3453,7 @@
 "ticker": "XLY",
 "name": "Discretionary",
 "date": "2026-12-03",
-"rs": 105.39
+"rs": 105.4
 },
 {
 "ticker": "XLB",
@@ -3837,7 +3837,7 @@
 "ticker": "XLB",
 "name": "Materials",
 "date": "2026-12-03",
-"rs": 103.9
+"rs": 103.91
 },
 {
 "ticker": "XLP",
@@ -4221,6 +4221,6 @@
 "ticker": "XLP",
 "name": "Staples",
 "date": "2026-12-03",
-"rs": 115.44
+"rs": 115.45
 }
 ]

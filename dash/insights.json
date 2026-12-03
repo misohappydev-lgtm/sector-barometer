@@ -25,14 +25,14 @@
 "ticker": "XLK",
 "name": "Tech",
 "score": 23,
-"reason": "Ahead over 1 week, behind over 4 weeks, 3 months; 6-month trend falling (-11.7% vs the market); pricey dip, 17% below its high; valuation expensive (P/E higher than 82% of its own history)."
+"reason": "Ahead over 1 week, behind over 4 weeks, 3 months; 6-month trend falling (-11.6% vs the market); pricey dip, 17% below its high; valuation expensive (P/E higher than 82% of its own history)."
 },
 {
 "kind": "story",
 "ticker": "1y",
 "name": "Past year",
 "score": 0,
-"reason": "Risk-on, S&P 500 +9.6%. Best vs the S&P 500: Energy (+33.7%) and Materials (+10.6%); worst: Communication (-14.2%) and Discretionary (-6.7%)."
+"reason": "Risk-on, S&P 500 +9.6%. Best vs the S&P 500: Energy (+33.8%) and Materials (+10.7%); worst: Communication (-14.2%) and Discretionary (-6.6%)."
 },
 {
 "kind": "story",
@@ -67,7 +67,7 @@
 "ticker": "1d",
 "name": "Today",
 "score": 0,
-"reason": "Mixed, S&P 500 +0.1%. Best vs the S&P 500: Tech (+1.8%) and Materials (+1.2%); worst: Communication (-1.8%) and Energy (-1.3%)."
+"reason": "Mixed, S&P 500 +0.0%. Best vs the S&P 500: Tech (+1.8%) and Materials (+1.2%); worst: Communication (-1.8%) and Energy (-1.3%)."
 },
 {
 "kind": "takeaway",
