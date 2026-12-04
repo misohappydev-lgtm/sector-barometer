@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:33+00:00",
+ "updated": "2026-12-04T11:03+00:00",
  "as_of": "2026-12-03",
  "sample": false,
  "safe_havens": {
@@ -344,7 +344,7 @@
   ],
   "ticker": "SPY",
   "name": "S&P 500",
-  "pe": 23.516518
+  "pe": 22.423616
  },
  "sectors": [
   {
@@ -455,7 +455,7 @@
    ],
    "ticker": "XLK",
    "name": "Technology",
-   "pe": 29.466705,
+   "pe": 25.710464,
    "rotation": {
     "ret_1d": 0.0184,
     "rel_1d": 0.018,
@@ -1203,7 +1203,7 @@
    ],
    "ticker": "XLC",
    "name": "Communication Services",
-   "pe": 17.255386,
+   "pe": 15.696517,
    "rotation": {
     "ret_1d": -0.0175,
     "rel_1d": -0.018,
@@ -1396,7 +1396,7 @@
       ],
       [
        "2024-11-27",
-       0.056
+       0.0559
       ],
       [
        "2025-03-04",
@@ -1935,7 +1935,7 @@
    ],
    "ticker": "XLI",
    "name": "Industrials",
-   "pe": 27.63425,
+   "pe": 27.178314,
    "rotation": {
     "ret_1d": 0.0083,
     "rel_1d": 0.0079,
@@ -2683,7 +2683,7 @@
    ],
    "ticker": "XLE",
    "name": "Energy",
-   "pe": 15.693393,
+   "pe": 13.849033,
    "rotation": {
     "ret_1d": -0.0127,
     "rel_1d": -0.0132,
@@ -3431,7 +3431,7 @@
    ],
    "ticker": "XLU",
    "name": "Utilities",
-   "pe": 18.365791,
+   "pe": 18.570187,
    "rotation": {
     "ret_1d": 0.0034,
     "rel_1d": 0.0029,
@@ -4179,7 +4179,7 @@
    ],
    "ticker": "XLV",
    "name": "Health Care",
-   "pe": 29.750675,
+   "pe": 31.213549,
    "rotation": {
     "ret_1d": -0.0072,
     "rel_1d": -0.0076,
@@ -4927,7 +4927,7 @@
    ],
    "ticker": "XLF",
    "name": "Financials",
-   "pe": 15.287631,
+   "pe": 16.07643,
    "rotation": {
     "ret_1d": -0.0107,
     "rel_1d": -0.0111,
@@ -5675,7 +5675,7 @@
    ],
    "ticker": "XLRE",
    "name": "Real Estate",
-   "pe": 29.307465,
+   "pe": 30.657572,
    "rotation": {
     "ret_1d": 0.0023,
     "rel_1d": 0.0019,
@@ -6419,7 +6419,7 @@
    ],
    "ticker": "XLY",
    "name": "Consumer Discretionary",
-   "pe": 25.27626,
+   "pe": 25.252546,
    "rotation": {
     "ret_1d": -0.0049,
     "rel_1d": -0.0053,
@@ -7167,7 +7167,7 @@
    ],
    "ticker": "XLB",
    "name": "Materials",
-   "pe": 21.707994,
+   "pe": 23.64931,
    "rotation": {
     "ret_1d": 0.0124,
     "rel_1d": 0.012,
@@ -7915,7 +7915,7 @@
    ],
    "ticker": "XLP",
    "name": "Consumer Staples",
-   "pe": 24.677523,
+   "pe": 26.314674,
    "rotation": {
     "ret_1d": 0.0003,
     "rel_1d": -0.0001,
