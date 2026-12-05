@@ -381,7 +381,7 @@
 "ticker": "XLK",
 "name": "Tech",
 "date": "2026-12-04",
-"rs": 90.08
+"rs": 90.11
 },
 {
 "ticker": "XLI",
@@ -1533,7 +1533,7 @@
 "ticker": "XLE",
 "name": "Energy",
 "date": "2026-12-04",
-"rs": 111.38
+"rs": 111.4
 },
 {
 "ticker": "XLU",
@@ -2301,7 +2301,7 @@
 "ticker": "XLF",
 "name": "Financials",
 "date": "2026-12-04",
-"rs": 109.54
+"rs": 109.56
 },
 {
 "ticker": "XLY",
@@ -3069,7 +3069,7 @@
 "ticker": "XLV",
 "name": "Health Care",
 "date": "2026-12-04",
-"rs": 123.11
+"rs": 123.12
 },
 {
 "ticker": "XLRE",
