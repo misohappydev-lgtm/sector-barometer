@@ -1089,7 +1089,7 @@
 "name": "Energy",
 "period": "1d",
 "end": "2026-12-08",
-"rel": -0.0016
+"rel": -0.0017
 },
 {
 "ticker": "XLE",
@@ -1173,7 +1173,7 @@
 "name": "Energy",
 "period": "1w",
 "end": "2026-12-08",
-"rel": 0.0132
+"rel": 0.0131
 },
 {
 "ticker": "XLE",
@@ -1257,7 +1257,7 @@
 "name": "Energy",
 "period": "4w",
 "end": "2026-12-08",
-"rel": 0.0494
+"rel": 0.0493
 },
 {
 "ticker": "XLE",
@@ -1341,7 +1341,7 @@
 "name": "Energy",
 "period": "3m",
 "end": "2026-12-08",
-"rel": 0.0128
+"rel": 0.0127
 },
 {
 "ticker": "XLE",
@@ -1425,7 +1425,7 @@
 "name": "Energy",
 "period": "6m",
 "end": "2026-12-08",
-"rel": 0.1187
+"rel": 0.1185
 },
 {
 "ticker": "XLE",
@@ -1509,7 +1509,7 @@
 "name": "Energy",
 "period": "1y",
 "end": "2026-12-08",
-"rel": 0.3359
+"rel": 0.3357
 },
 {
 "ticker": "XLC",
@@ -3581,7 +3581,7 @@
 "name": "Financials",
 "period": "1d",
 "end": "2026-12-08",
-"rel": -0.0025
+"rel": -0.0023
 },
 {
 "ticker": "XLF",
@@ -3665,7 +3665,7 @@
 "name": "Financials",
 "period": "1w",
 "end": "2026-12-08",
-"rel": 0.0114
+"rel": 0.0116
 },
 {
 "ticker": "XLF",
@@ -3749,7 +3749,7 @@
 "name": "Financials",
 "period": "4w",
 "end": "2026-12-08",
-"rel": 0.0095
+"rel": 0.0097
 },
 {
 "ticker": "XLF",
@@ -3777,7 +3777,7 @@
 "name": "Financials",
 "period": "3m",
 "end": "2024-12-03",
-"rel": 0.0145
+"rel": 0.0146
 },
 {
 "ticker": "XLF",
@@ -3833,7 +3833,7 @@
 "name": "Financials",
 "period": "3m",
 "end": "2026-12-08",
-"rel": 0.0388
+"rel": 0.0389
 },
 {
 "ticker": "XLF",
@@ -3917,7 +3917,7 @@
 "name": "Financials",
 "period": "6m",
 "end": "2026-12-08",
-"rel": 0.0942
+"rel": 0.0944
 },
 {
 "ticker": "XLF",
@@ -4001,7 +4001,7 @@
 "name": "Financials",
 "period": "1y",
 "end": "2026-12-08",
-"rel": -0.0013
+"rel": -0.0011
 },
 {
 "ticker": "XLRE",
@@ -5450,7 +5450,7 @@
 "name": "Staples",
 "period": "1y",
 "end": "2018-11-28",
-"rel": -0.0251
+"rel": -0.025
 },
 {
 "ticker": "XLP",

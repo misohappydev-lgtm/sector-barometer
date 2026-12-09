@@ -1149,7 +1149,7 @@
 "ticker": "XLE",
 "name": "Energy",
 "date": "2026-12-08",
-"rs": 112.01
+"rs": 111.99
 },
 {
 "ticker": "XLC",
@@ -2001,7 +2001,7 @@
 "ticker": "XLY",
 "name": "Discretionary",
 "date": "2026-07-17",
-"rs": 98.74
+"rs": 98.73
 },
 {
 "ticker": "XLY",
@@ -3069,7 +3069,7 @@
 "ticker": "XLF",
 "name": "Financials",
 "date": "2026-12-08",
-"rs": 109.53
+"rs": 109.55
 },
 {
 "ticker": "XLRE",
