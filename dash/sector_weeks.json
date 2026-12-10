@@ -81,7 +81,7 @@
 "name": "Tech",
 "period": "1d",
 "end": "2026-12-10",
-"rel": -0.0124
+"rel": -0.0121
 },
 {
 "ticker": "XLK",
@@ -165,7 +165,7 @@
 "name": "Tech",
 "period": "1w",
 "end": "2026-12-10",
-"rel": -0.0292
+"rel": -0.0289
 },
 {
 "ticker": "XLK",
@@ -249,7 +249,7 @@
 "name": "Tech",
 "period": "4w",
 "end": "2026-12-10",
-"rel": -0.0418
+"rel": -0.0415
 },
 {
 "ticker": "XLK",
@@ -333,7 +333,7 @@
 "name": "Tech",
 "period": "3m",
 "end": "2026-12-10",
-"rel": -0.1004
+"rel": -0.1001
 },
 {
 "ticker": "XLK",
@@ -417,7 +417,7 @@
 "name": "Tech",
 "period": "6m",
 "end": "2026-12-10",
-"rel": -0.115
+"rel": -0.1147
 },
 {
 "ticker": "XLK",
@@ -501,7 +501,7 @@
 "name": "Tech",
 "period": "1y",
 "end": "2026-12-10",
-"rel": 0.0057
+"rel": 0.006
 },
 {
 "ticker": "XLI",
@@ -585,7 +585,7 @@
 "name": "Industrials",
 "period": "1d",
 "end": "2026-12-10",
-"rel": -0.0075
+"rel": -0.007
 },
 {
 "ticker": "XLI",
@@ -669,7 +669,7 @@
 "name": "Industrials",
 "period": "1w",
 "end": "2026-12-10",
-"rel": -0.0093
+"rel": -0.0088
 },
 {
 "ticker": "XLI",
@@ -753,7 +753,7 @@
 "name": "Industrials",
 "period": "4w",
 "end": "2026-12-10",
-"rel": 0.0239
+"rel": 0.0243
 },
 {
 "ticker": "XLI",
@@ -837,7 +837,7 @@
 "name": "Industrials",
 "period": "3m",
 "end": "2026-12-10",
-"rel": 0.0218
+"rel": 0.0223
 },
 {
 "ticker": "XLI",
@@ -921,7 +921,7 @@
 "name": "Industrials",
 "period": "6m",
 "end": "2026-12-10",
-"rel": -0.0265
+"rel": -0.0261
 },
 {
 "ticker": "XLI",
@@ -1005,7 +1005,7 @@
 "name": "Industrials",
 "period": "1y",
 "end": "2026-12-10",
-"rel": 0.0306
+"rel": 0.0311
 },
 {
 "ticker": "XLU",
@@ -1089,7 +1089,7 @@
 "name": "Utilities",
 "period": "1d",
 "end": "2026-12-10",
-"rel": 0.0098
+"rel": 0.0101
 },
 {
 "ticker": "XLU",
@@ -1173,7 +1173,7 @@
 "name": "Utilities",
 "period": "1w",
 "end": "2026-12-10",
-"rel": 0.0083
+"rel": 0.0086
 },
 {
 "ticker": "XLU",
@@ -1257,7 +1257,7 @@
 "name": "Utilities",
 "period": "4w",
 "end": "2026-12-10",
-"rel": 0.0524
+"rel": 0.0527
 },
 {
 "ticker": "XLU",
@@ -1341,7 +1341,7 @@
 "name": "Utilities",
 "period": "3m",
 "end": "2026-12-10",
-"rel": 0.096
+"rel": 0.0962
 },
 {
 "ticker": "XLU",
@@ -1425,7 +1425,7 @@
 "name": "Utilities",
 "period": "6m",
 "end": "2026-12-10",
-"rel": 0.0282
+"rel": 0.0285
 },
 {
 "ticker": "XLU",
@@ -1509,7 +1509,7 @@
 "name": "Utilities",
 "period": "1y",
 "end": "2026-12-10",
-"rel": -0.0097
+"rel": -0.0094
 },
 {
 "ticker": "XLC",
@@ -1593,7 +1593,7 @@
 "name": "Communication",
 "period": "1d",
 "end": "2026-12-10",
-"rel": 0.0128
+"rel": 0.0131
 },
 {
 "ticker": "XLC",
@@ -1677,7 +1677,7 @@
 "name": "Communication",
 "period": "1w",
 "end": "2026-12-10",
-"rel": 0.0563
+"rel": 0.0566
 },
 {
 "ticker": "XLC",
@@ -1761,7 +1761,7 @@
 "name": "Communication",
 "period": "4w",
 "end": "2026-12-10",
-"rel": 0.0824
+"rel": 0.0827
 },
 {
 "ticker": "XLC",
@@ -1845,7 +1845,7 @@
 "name": "Communication",
 "period": "3m",
 "end": "2026-12-10",
-"rel": 0.0529
+"rel": 0.0532
 },
 {
 "ticker": "XLC",
@@ -1929,7 +1929,7 @@
 "name": "Communication",
 "period": "6m",
 "end": "2026-12-10",
-"rel": 0.024
+"rel": 0.0243
 },
 {
 "ticker": "XLC",
@@ -1985,7 +1985,7 @@
 "name": "Communication",
 "period": "1y",
 "end": "2026-12-10",
-"rel": -0.0887
+"rel": -0.0884
 },
 {
 "ticker": "XLY",
@@ -2069,7 +2069,7 @@
 "name": "Discretionary",
 "period": "1d",
 "end": "2026-12-10",
-"rel": 0.0089
+"rel": 0.0092
 },
 {
 "ticker": "XLY",
@@ -2153,7 +2153,7 @@
 "name": "Discretionary",
 "period": "1w",
 "end": "2026-12-10",
-"rel": -0.0051
+"rel": -0.0048
 },
 {
 "ticker": "XLY",
@@ -2237,7 +2237,7 @@
 "name": "Discretionary",
 "period": "4w",
 "end": "2026-12-10",
-"rel": 0.019
+"rel": 0.0193
 },
 {
 "ticker": "XLY",
@@ -2321,7 +2321,7 @@
 "name": "Discretionary",
 "period": "3m",
 "end": "2026-12-10",
-"rel": 0.0916
+"rel": 0.0919
 },
 {
 "ticker": "XLY",
@@ -2405,7 +2405,7 @@
 "name": "Discretionary",
 "period": "6m",
 "end": "2026-12-10",
-"rel": 0.0288
+"rel": 0.0291
 },
 {
 "ticker": "XLY",
@@ -2489,7 +2489,7 @@
 "name": "Discretionary",
 "period": "1y",
 "end": "2026-12-10",
-"rel": -0.0641
+"rel": -0.0638
 },
 {
 "ticker": "XLE",
@@ -2573,7 +2573,7 @@
 "name": "Energy",
 "period": "1d",
 "end": "2026-12-10",
-"rel": 0.0126
+"rel": 0.0129
 },
 {
 "ticker": "XLE",
@@ -2657,7 +2657,7 @@
 "name": "Energy",
 "period": "1w",
 "end": "2026-12-10",
-"rel": 0.0314
+"rel": 0.0317
 },
 {
 "ticker": "XLE",
@@ -2741,7 +2741,7 @@
 "name": "Energy",
 "period": "4w",
 "end": "2026-12-10",
-"rel": 0.0489
+"rel": 0.0492
 },
 {
 "ticker": "XLE",
@@ -2825,7 +2825,7 @@
 "name": "Energy",
 "period": "3m",
 "end": "2026-12-10",
-"rel": 0.0312
+"rel": 0.0315
 },
 {
 "ticker": "XLE",
@@ -2909,7 +2909,7 @@
 "name": "Energy",
 "period": "6m",
 "end": "2026-12-10",
-"rel": 0.1373
+"rel": 0.1376
 },
 {
 "ticker": "XLE",
@@ -2993,7 +2993,7 @@
 "name": "Energy",
 "period": "1y",
 "end": "2026-12-10",
-"rel": 0.3492
+"rel": 0.3496
 },
 {
 "ticker": "XLF",
@@ -3413,7 +3413,7 @@
 "name": "Financials",
 "period": "6m",
 "end": "2026-12-10",
-"rel": 0.088
+"rel": 0.0879
 },
 {
 "ticker": "XLF",
@@ -3497,7 +3497,7 @@
 "name": "Financials",
 "period": "1y",
 "end": "2026-12-10",
-"rel": 0.0013
+"rel": 0.0012
 },
 {
 "ticker": "XLB",
@@ -3581,7 +3581,7 @@
 "name": "Materials",
 "period": "1d",
 "end": "2026-12-10",
-"rel": -0.0102
+"rel": -0.0099
 },
 {
 "ticker": "XLB",
@@ -3665,7 +3665,7 @@
 "name": "Materials",
 "period": "1w",
 "end": "2026-12-10",
-"rel": 0.001
+"rel": 0.0013
 },
 {
 "ticker": "XLB",
@@ -3749,7 +3749,7 @@
 "name": "Materials",
 "period": "4w",
 "end": "2026-12-10",
-"rel": 0.0121
+"rel": 0.0124
 },
 {
 "ticker": "XLB",
@@ -3833,7 +3833,7 @@
 "name": "Materials",
 "period": "3m",
 "end": "2026-12-10",
-"rel": 0.0579
+"rel": 0.0582
 },
 {
 "ticker": "XLB",
@@ -3917,7 +3917,7 @@
 "name": "Materials",
 "period": "6m",
 "end": "2026-12-10",
-"rel": 0.0207
+"rel": 0.021
 },
 {
 "ticker": "XLB",
@@ -4001,7 +4001,7 @@
 "name": "Materials",
 "period": "1y",
 "end": "2026-12-10",
-"rel": 0.1259
+"rel": 0.1262
 },
 {
 "ticker": "XLV",
@@ -4085,7 +4085,7 @@
 "name": "Health Care",
 "period": "1d",
 "end": "2026-12-10",
-"rel": 0.0063
+"rel": 0.0066
 },
 {
 "ticker": "XLV",
@@ -4169,7 +4169,7 @@
 "name": "Health Care",
 "period": "1w",
 "end": "2026-12-10",
-"rel": 0.0322
+"rel": 0.0325
 },
 {
 "ticker": "XLV",
@@ -4253,7 +4253,7 @@
 "name": "Health Care",
 "period": "4w",
 "end": "2026-12-10",
-"rel": 0.0245
+"rel": 0.0248
 },
 {
 "ticker": "XLV",
@@ -4337,7 +4337,7 @@
 "name": "Health Care",
 "period": "3m",
 "end": "2026-12-10",
-"rel": 0.1675
+"rel": 0.1678
 },
 {
 "ticker": "XLV",
@@ -4421,7 +4421,7 @@
 "name": "Health Care",
 "period": "6m",
 "end": "2026-12-10",
-"rel": 0.2167
+"rel": 0.217
 },
 {
 "ticker": "XLV",
@@ -4505,7 +4505,7 @@
 "name": "Health Care",
 "period": "1y",
 "end": "2026-12-10",
-"rel": 0.1765
+"rel": 0.1769
 },
 {
 "ticker": "XLP",
@@ -4589,7 +4589,7 @@
 "name": "Staples",
 "period": "1d",
 "end": "2026-12-10",
-"rel": 0.0128
+"rel": 0.0131
 },
 {
 "ticker": "XLP",
@@ -4673,7 +4673,7 @@
 "name": "Staples",
 "period": "1w",
 "end": "2026-12-10",
-"rel": 0.0285
+"rel": 0.0287
 },
 {
 "ticker": "XLP",
@@ -4757,7 +4757,7 @@
 "name": "Staples",
 "period": "4w",
 "end": "2026-12-10",
-"rel": 0.057
+"rel": 0.0573
 },
 {
 "ticker": "XLP",
@@ -4841,7 +4841,7 @@
 "name": "Staples",
 "period": "3m",
 "end": "2026-12-10",
-"rel": 0.1624
+"rel": 0.1627
 },
 {
 "ticker": "XLP",
@@ -4925,7 +4925,7 @@
 "name": "Staples",
 "period": "6m",
 "end": "2026-12-10",
-"rel": 0.11
+"rel": 0.1103
 },
 {
 "ticker": "XLP",
@@ -4995,7 +4995,7 @@
 "name": "Staples",
 "period": "1y",
 "end": "2024-12-05",
-"rel": -0.1389
+"rel": -0.139
 },
 {
 "ticker": "XLP",
@@ -5009,7 +5009,7 @@
 "name": "Staples",
 "period": "1y",
 "end": "2026-12-10",
-"rel": 0.1431
+"rel": 0.1434
 },
 {
 "ticker": "XLRE",
@@ -5093,7 +5093,7 @@
 "name": "Real Estate",
 "period": "1d",
 "end": "2026-12-10",
-"rel": 0.0102
+"rel": 0.0105
 },
 {
 "ticker": "XLRE",
@@ -5177,7 +5177,7 @@
 "name": "Real Estate",
 "period": "1w",
 "end": "2026-12-10",
-"rel": 0.0361
+"rel": 0.0364
 },
 {
 "ticker": "XLRE",
@@ -5261,7 +5261,7 @@
 "name": "Real Estate",
 "period": "4w",
 "end": "2026-12-10",
-"rel": 0.0465
+"rel": 0.0468
 },
 {
 "ticker": "XLRE",
@@ -5345,7 +5345,7 @@
 "name": "Real Estate",
 "period": "3m",
 "end": "2026-12-10",
-"rel": 0.0842
+"rel": 0.0845
 },
 {
 "ticker": "XLRE",
@@ -5429,7 +5429,7 @@
 "name": "Real Estate",
 "period": "6m",
 "end": "2026-12-10",
-"rel": 0.0235
+"rel": 0.0238
 },
 {
 "ticker": "XLRE",
@@ -5506,6 +5506,6 @@
 "name": "Real Estate",
 "period": "1y",
 "end": "2026-12-10",
-"rel": 0.0673
+"rel": 0.0676
 }
 ]

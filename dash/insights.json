@@ -4,70 +4,77 @@
 "ticker": "XLV",
 "name": "Health Care",
 "score": 86,
-"reason": "Beat the S&P 500 on all three timeframes (+16.8% over 3 months); 6-month trend rising (+22.6% vs the market); pullback, 5% below its high; valuation expensive (P/E higher than 88% of its own history)."
+"reason": "Beat the S&P 500 on all three timeframes (+16.8% over 3 months); 6-month trend rising (+22.7% vs the market); pullback, 5% below its high; valuation expensive (P/E higher than 87% of its own history)."
 },
 {
 "kind": "strong",
 "ticker": "XLP",
 "name": "Staples",
 "score": 85,
-"reason": "Beat the S&P 500 on all three timeframes (+16.2% over 3 months); 6-month trend rising (+11.5% vs the market); valuation expensive (P/E higher than 95% of its own history)."
+"reason": "Beat the S&P 500 on all three timeframes (+16.3% over 3 months); 6-month trend rising (+11.5% vs the market); valuation expensive (P/E higher than 94% of its own history)."
 },
 {
 "kind": "strong",
 "ticker": "XLU",
 "name": "Utilities",
 "score": 70,
-"reason": "Beat the S&P 500 on all three timeframes (+9.6% over 3 months); 6-month trend rising (+2.9% vs the market); pullback, 8% below its high; valuation expensive (P/E higher than 80% of its own history)."
+"reason": "Beat the S&P 500 on all three timeframes (+9.6% over 3 months); 6-month trend rising (+3.0% vs the market); pullback, 8% below its high; valuation expensive (P/E higher than 80% of its own history)."
 },
 {
 "kind": "dip",
 "ticker": "XLC",
 "name": "Communication",
 "score": 67,
-"reason": "Beat the S&P 500 on all three timeframes (+5.3% over 3 months); 6-month trend rising (+2.5% vs the market); pullback, 8% below its high; valuation cheap (P/E higher than 20% of its own history)."
+"reason": "Beat the S&P 500 on all three timeframes (+5.3% over 3 months); 6-month trend rising (+2.5% vs the market); pullback, 8% below its high; valuation cheap (P/E higher than 24% of its own history)."
+},
+{
+"kind": "dip",
+"ticker": "XLE",
+"name": "Energy",
+"score": 61,
+"reason": "Beat the S&P 500 on all three timeframes (+3.1% over 3 months); 6-month trend rising (+14.4% vs the market); on sale, 12% below its high; valuation fair (P/E higher than 49% of its own history)."
 },
 {
 "kind": "avoid",
 "ticker": "XLK",
 "name": "Tech",
 "score": 9,
-"reason": "Trailed the S&P 500 on all three timeframes (-10.0% over 3 months); 6-month trend falling (-12.0% vs the market); pricey dip, 24% below its high; valuation expensive (P/E higher than 82% of its own history)."
+"reason": "Trailed the S&P 500 on all three timeframes (-10.0% over 3 months); 6-month trend falling (-12.0% vs the market); pricey dip, 24% below its high; valuation expensive (P/E higher than 72% of its own history)."
 },
 {
 "kind": "story",
 "ticker": "1y",
 "name": "Past year",
 "score": 0,
-"reason": "Risk-on, S&P 500 +4.1%. Best vs the S&P 500: Energy (+34.9%) and Health Care (+17.6%); worst: Communication (-8.9%) and Discretionary (-6.4%)."
+"reason": "Risk-on, S&P 500 +4.1%. Best vs the S&P 500: Energy (+35.0%) and Health Care (+17.7%); worst: Communication (-8.8%) and Discretionary (-6.4%)."
 },
 {
 "kind": "story",
 "ticker": "6m",
 "name": "Past 6 months",
 "score": 0,
-"reason": "Risk-off, S&P 500 -4.1%. Best vs the S&P 500: Health Care (+21.7%) and Energy (+13.7%); worst: Tech (-11.5%) and Industrials (-2.6%)."
+"reason": "Risk-off, S&P 500 -4.2%. Best vs the S&P 500: Health Care (+21.7%) and Energy (+13.8%); worst: Tech (-11.5%) and Industrials (-2.6%)."
 },
 {
 "kind": "story",
 "ticker": "3m",
 "name": "Past 3 months",
 "score": 0,
-"reason": "Risk-off, S&P 500 -7.7%. Best vs the S&P 500: Health Care (+16.8%) and Staples (+16.2%); worst: Tech (-10.0%) and Industrials (+2.2%)."
+"reason": "Risk-off, S&P 500 -7.7%. Best vs the S&P 500: Health Care (+16.8%) and Staples (+16.3%); worst: Tech (-10.0%) and Industrials (+2.2%)."
 },
 {
 "kind": "story",
 "ticker": "4w",
 "name": "Past 4 weeks",
 "score": 0,
-"reason": "Risk-off, S&P 500 -7.4%. Best vs the S&P 500: Communication (+8.2%) and Staples (+5.7%); worst: Tech (-4.2%) and Financials (+0.7%)."
+"reason": "Risk-off, S&P 500 -7.4%. Best vs the S&P 500: Communication (+8.3%) and Staples (+5.7%); worst: Tech (-4.2%) and Financials (+0.7%)."
 },
 {
 "kind": "story",
 "ticker": "1w",
 "name": "This week",
 "score": 0,
-"reason": "Risk-off, S&P 500 -4.8%. Best vs the S&P 500: Communication (+5.6%) and Real Estate (+3.6%); worst: Tech (-2.9%) and Industrials (-0.9%)."
+"reason": "Risk-off, S&P 500 -4.8%. Best vs the S&P 500: Communication (+5.7%) and Real Estate (+3.6%); worst: Tech (-2.9%) and Industrials (-0.9%)."
 },
 {
 "kind": "story",
