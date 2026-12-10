@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:28+00:00",
+ "updated": "2026-12-10T10:23+00:00",
  "as_of": "2026-12-09",
  "sample": false,
  "safe_havens": {
@@ -25,34 +25,34 @@
     "ticker": "IWM",
     "name": "US small caps (Russell 2000)",
     "group": "Stocks",
-    "ret_1d": 0.0074,
+    "ret_1d": 0.0072,
     "ret_prev_1d": -0.0035,
-    "ret_1w": -0.0162,
+    "ret_1w": -0.0164,
     "ret_prev_1w": 0.0368,
-    "ret_4w": -0.0289,
+    "ret_4w": -0.029,
     "ret_prev_4w": 0.014,
-    "ret_3m": -0.0504,
+    "ret_3m": -0.0506,
     "ret_prev_3m": 0.0225,
-    "ret_6m": -0.0291,
+    "ret_6m": -0.0292,
     "ret_prev_6m": 0.1301,
-    "ret_1y": 0.0972,
+    "ret_1y": 0.097,
     "ret_prev_1y": 0.0527
    },
    {
     "ticker": "VEA",
     "name": "Developed markets (Europe, Japan)",
     "group": "Stocks",
-    "ret_1d": 0.0046,
+    "ret_1d": 0.0047,
     "ret_prev_1d": 0.0003,
-    "ret_1w": -0.001,
+    "ret_1w": -0.0009,
     "ret_prev_1w": 0.0406,
-    "ret_4w": -0.0179,
+    "ret_4w": -0.0177,
     "ret_prev_4w": -0.01,
-    "ret_3m": -0.0505,
+    "ret_3m": -0.0504,
     "ret_prev_3m": 0.0507,
-    "ret_6m": -0.0024,
+    "ret_6m": -0.0022,
     "ret_prev_6m": 0.1322,
-    "ret_1y": 0.1295,
+    "ret_1y": 0.1297,
     "ret_prev_1y": 0.2643
    },
    {
@@ -79,14 +79,14 @@
     "ret_1d": 0.0001,
     "ret_prev_1d": 0.0001,
     "ret_1w": 0.0009,
-    "ret_prev_1w": -0.0024,
-    "ret_4w": -0.0002,
+    "ret_prev_1w": 0.0008,
+    "ret_4w": 0.003,
     "ret_prev_4w": 0.003,
-    "ret_3m": 0.0063,
+    "ret_3m": 0.0095,
     "ret_prev_3m": 0.009,
-    "ret_6m": 0.0153,
+    "ret_6m": 0.0186,
     "ret_prev_6m": 0.0179,
-    "ret_1y": 0.0335,
+    "ret_1y": 0.0369,
     "ret_prev_1y": 0.0426
    },
    {
@@ -96,14 +96,14 @@
     "ret_1d": 0.0043,
     "ret_prev_1d": -0.0011,
     "ret_1w": 0.0094,
-    "ret_prev_1w": -0.0134,
-    "ret_4w": 0.0027,
+    "ret_prev_1w": -0.0101,
+    "ret_4w": 0.0061,
     "ret_prev_4w": 0.0199,
-    "ret_3m": 0.0077,
+    "ret_3m": 0.0111,
     "ret_prev_3m": -0.0167,
-    "ret_6m": -0.0091,
+    "ret_6m": -0.0058,
     "ret_prev_6m": -0.0078,
-    "ret_1y": -0.0168,
+    "ret_1y": -0.0135,
     "ret_prev_1y": 0.0528
    },
    {
@@ -113,14 +113,14 @@
     "ret_1d": 0.0086,
     "ret_prev_1d": -0.0031,
     "ret_1w": 0.0159,
-    "ret_prev_1w": -0.0207,
-    "ret_4w": 0.0023,
+    "ret_prev_1w": -0.0168,
+    "ret_4w": 0.0064,
     "ret_prev_4w": 0.0364,
-    "ret_3m": 0.0119,
+    "ret_3m": 0.0159,
     "ret_prev_3m": -0.0373,
-    "ret_6m": -0.0258,
+    "ret_6m": -0.0219,
     "ret_prev_6m": -0.012,
-    "ret_1y": -0.0376,
+    "ret_1y": -0.0337,
     "ret_prev_1y": -0.0241
    },
    {
@@ -164,14 +164,14 @@
     "ret_1d": 0.0017,
     "ret_prev_1d": 0.0007,
     "ret_1w": 0.0001,
-    "ret_prev_1w": -0.0013,
-    "ret_4w": -0.0109,
+    "ret_prev_1w": 0.0039,
+    "ret_4w": -0.0058,
     "ret_prev_4w": 0.0064,
-    "ret_3m": -0.0196,
+    "ret_3m": -0.0145,
     "ret_prev_3m": 0.0042,
-    "ret_6m": -0.0155,
+    "ret_6m": -0.0104,
     "ret_prev_6m": 0.0164,
-    "ret_1y": 0.0006,
+    "ret_1y": 0.0058,
     "ret_prev_1y": 0.0691
    },
    {
@@ -219,19 +219,19 @@
   "risk_best_1w": "Gold",
   "verdict_4w": "Risk-off over the last 4 weeks: stocks are trailing cash, and safe money is favoring bonds. Junk bonds are lagging Treasuries, an early stress sign.",
   "mood_4w": "off",
-  "risk_gap_4w": -0.0363,
+  "risk_gap_4w": -0.04,
   "risk_best_4w": "Treasuries",
   "verdict_3m": "Risk-off over the last 3 months: stocks are trailing cash, and safe money is favoring bonds. Junk bonds are lagging Treasuries, an early stress sign.",
   "mood_3m": "off",
-  "risk_gap_3m": -0.0532,
+  "risk_gap_3m": -0.0572,
   "risk_best_3m": "Treasuries",
   "verdict_6m": "Risk-off over the last 6 months: stocks are trailing cash, and safe money is favoring cash.",
   "mood_6m": "off",
-  "risk_gap_6m": -0.0112,
+  "risk_gap_6m": -0.0145,
   "risk_best_6m": "Cash",
   "verdict_1y": "Risk-on over the last year: money is choosing stocks over bonds and cash.",
   "mood_1y": "on",
-  "risk_gap_1y": 0.0381,
+  "risk_gap_1y": 0.0347,
   "risk_best_1y": "Cash",
   "verdict": "Risk-off over the last 4 weeks: stocks are trailing cash, and safe money is favoring bonds. Junk bonds are lagging Treasuries, an early stress sign.",
   "mood": "off"
@@ -348,17 +348,17 @@
  },
  "sectors": [
   {
-   "price": 160.84,
-   "dd52": -0.2038,
-   "dd_ath": -0.2038,
-   "rarity": 84.2,
+   "price": 160.87,
+   "dd52": -0.2036,
+   "dd_ath": -0.2036,
+   "rarity": 84.1,
    "days_since_peak": 64,
-   "chg_1m": -0.0588,
-   "chg_3m": -0.1306,
-   "vs_200": -0.0664,
+   "chg_1m": -0.0586,
+   "chg_3m": -0.1305,
+   "vs_200": -0.0662,
    "rsi": 44.4,
-   "rel_dd": -0.1518,
-   "rel_3m": -0.0893,
+   "rel_dd": -0.1517,
+   "rel_3m": -0.0892,
    "history_start": "1998-12-22",
    "label": "Pricey Dip",
    "why": "Down 20%, but its P/E is still higher than 82% of its own history, so the drop hasn't made it cheap. Weaker than the market, so the dip is sector-specific.",
@@ -455,30 +455,30 @@
    ],
    "ticker": "XLK",
    "name": "Technology",
-   "pe": 24.748766,
+   "pe": 24.753382,
    "rotation": {
-    "ret_1d": 0.0081,
-    "rel_1d": 0.0075,
+    "ret_1d": 0.0083,
+    "rel_1d": 0.0077,
     "rel_prev_1d": 0.0103,
     "flow_1d": "flat",
-    "ret_1w": -0.0197,
-    "rel_1w": -0.0006,
+    "ret_1w": -0.0195,
+    "rel_1w": -0.0004,
     "rel_prev_1w": 0.0165,
     "flow_1w": "flat",
-    "ret_4w": -0.0478,
-    "rel_4w": -0.0142,
+    "ret_4w": -0.0476,
+    "rel_4w": -0.014,
     "rel_prev_4w": -0.1033,
     "flow_4w": "flat",
-    "ret_3m": -0.1306,
-    "rel_3m": -0.0893,
+    "ret_3m": -0.1305,
+    "rel_3m": -0.0892,
     "rel_prev_3m": 0.0025,
     "flow_3m": "out",
-    "ret_6m": -0.0872,
-    "rel_6m": -0.0914,
+    "ret_6m": -0.0871,
+    "rel_6m": -0.0912,
     "rel_prev_6m": 0.1326,
     "flow_6m": "out",
-    "ret_1y": 0.0951,
-    "rel_1y": 0.0235,
+    "ret_1y": 0.0953,
+    "rel_1y": 0.0237,
     "rel_prev_1y": 0.0936,
     "flow_1y": "flat",
     "flow": "flat",
@@ -530,7 +530,7 @@
       ],
       [
        "2026-12-09",
-       0.0075
+       0.0077
       ]
      ],
      "1w": [
@@ -580,7 +580,7 @@
       ],
       [
        "2026-12-09",
-       -0.0006
+       -0.0004
       ]
      ],
      "4w": [
@@ -630,7 +630,7 @@
       ],
       [
        "2026-12-09",
-       -0.0142
+       -0.014
       ]
      ],
      "3m": [
@@ -680,7 +680,7 @@
       ],
       [
        "2026-12-09",
-       -0.0893
+       -0.0892
       ]
      ],
      "6m": [
@@ -730,7 +730,7 @@
       ],
       [
        "2026-12-09",
-       -0.0914
+       -0.0912
       ]
      ],
      "1y": [
@@ -780,7 +780,7 @@
       ],
       [
        "2026-12-09",
-       0.0235
+       0.0237
       ]
      ]
     },
@@ -831,7 +831,7 @@
      ],
      [
       "2026-12-09",
-      -0.0006
+      -0.0004
      ]
     ],
     "rs": [
@@ -1089,7 +1089,7 @@
      ],
      [
       "2026-12-09",
-      90.9
+      90.92
      ]
     ]
    },
@@ -1951,7 +1951,7 @@
    ],
    "ticker": "XLC",
    "name": "Communication Services",
-   "pe": 16.088099,
+   "pe": 17.685858,
    "rotation": {
     "ret_1d": -0.0038,
     "rel_1d": -0.0044,
@@ -5162,7 +5162,7 @@
       ],
       [
        "2021-12-01",
-       -0.0963
+       -0.0962
       ],
       [
        "2022-06-02",
@@ -6316,17 +6316,17 @@
    "rank": 8
   },
   {
-   "price": 51.77,
-   "dd52": -0.0395,
-   "dd_ath": -0.0395,
-   "rarity": 39.9,
+   "price": 51.78,
+   "dd52": -0.0393,
+   "dd_ath": -0.0393,
+   "rarity": 39.8,
    "days_since_peak": 35,
-   "chg_1m": -0.0221,
-   "chg_3m": 0.0246,
-   "vs_200": 0.0173,
-   "rsi": 51.9,
-   "rel_dd": -0.0819,
-   "rel_3m": 0.0659,
+   "chg_1m": -0.0219,
+   "chg_3m": 0.0248,
+   "vs_200": 0.0175,
+   "rsi": 52.0,
+   "rel_dd": -0.0818,
+   "rel_3m": 0.0661,
    "history_start": "1998-12-22",
    "label": "Normal",
    "why": "Within 5% of its 52-week high.",
@@ -6423,30 +6423,30 @@
    ],
    "ticker": "XLB",
    "name": "Materials",
-   "pe": 23.454496,
+   "pe": 23.459026,
    "rotation": {
-    "ret_1d": 0.0125,
-    "rel_1d": 0.012,
+    "ret_1d": 0.0127,
+    "rel_1d": 0.0122,
     "rel_prev_1d": -0.0159,
     "flow_1d": "in",
-    "ret_1w": 0.0041,
-    "rel_1w": 0.0232,
+    "ret_1w": 0.0043,
+    "rel_1w": 0.0234,
     "rel_prev_1w": -0.0002,
     "flow_1w": "in",
-    "ret_4w": -0.0204,
-    "rel_4w": 0.0131,
+    "ret_4w": -0.0202,
+    "rel_4w": 0.0133,
     "rel_prev_4w": 0.0991,
     "flow_4w": "flat",
-    "ret_3m": 0.0246,
-    "rel_3m": 0.0659,
+    "ret_3m": 0.0248,
+    "rel_3m": 0.0661,
     "rel_prev_3m": -0.0201,
     "flow_3m": "in",
-    "ret_6m": 0.0525,
-    "rel_6m": 0.0484,
+    "ret_6m": 0.0527,
+    "rel_6m": 0.0486,
     "rel_prev_6m": 0.0846,
     "flow_6m": "flat",
-    "ret_1y": 0.2122,
-    "rel_1y": 0.1406,
+    "ret_1y": 0.2124,
+    "rel_1y": 0.1408,
     "rel_prev_1y": -0.1901,
     "flow_1y": "in",
     "flow": "flat",
@@ -6498,7 +6498,7 @@
       ],
       [
        "2026-12-09",
-       0.012
+       0.0122
       ]
      ],
      "1w": [
@@ -6548,7 +6548,7 @@
       ],
       [
        "2026-12-09",
-       0.0232
+       0.0234
       ]
      ],
      "4w": [
@@ -6598,7 +6598,7 @@
       ],
       [
        "2026-12-09",
-       0.0131
+       0.0133
       ]
      ],
      "3m": [
@@ -6648,7 +6648,7 @@
       ],
       [
        "2026-12-09",
-       0.0659
+       0.0661
       ]
      ],
      "6m": [
@@ -6698,7 +6698,7 @@
       ],
       [
        "2026-12-09",
-       0.0484
+       0.0486
       ]
      ],
      "1y": [
@@ -6748,7 +6748,7 @@
       ],
       [
        "2026-12-09",
-       0.1406
+       0.1408
       ]
      ]
     },
@@ -6799,7 +6799,7 @@
      ],
      [
       "2026-12-09",
-      0.0232
+      0.0234
      ]
     ],
     "rs": [
@@ -7057,7 +7057,7 @@
      ],
      [
       "2026-12-09",
-      104.82
+      104.84
      ]
     ]
    },
@@ -7171,7 +7171,7 @@
    ],
    "ticker": "XLRE",
    "name": "Real Estate",
-   "pe": 30.87411,
+   "pe": 29.514467,
    "rotation": {
     "ret_1d": 0.0029,
     "rel_1d": 0.0024,

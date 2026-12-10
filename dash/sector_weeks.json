@@ -81,7 +81,7 @@
 "name": "Tech",
 "period": "1d",
 "end": "2026-12-09",
-"rel": 0.0075
+"rel": 0.0077
 },
 {
 "ticker": "XLK",
@@ -165,7 +165,7 @@
 "name": "Tech",
 "period": "1w",
 "end": "2026-12-09",
-"rel": -0.0006
+"rel": -0.0004
 },
 {
 "ticker": "XLK",
@@ -249,7 +249,7 @@
 "name": "Tech",
 "period": "4w",
 "end": "2026-12-09",
-"rel": -0.0142
+"rel": -0.014
 },
 {
 "ticker": "XLK",
@@ -333,7 +333,7 @@
 "name": "Tech",
 "period": "3m",
 "end": "2026-12-09",
-"rel": -0.0893
+"rel": -0.0892
 },
 {
 "ticker": "XLK",
@@ -417,7 +417,7 @@
 "name": "Tech",
 "period": "6m",
 "end": "2026-12-09",
-"rel": -0.0914
+"rel": -0.0912
 },
 {
 "ticker": "XLK",
@@ -501,7 +501,7 @@
 "name": "Tech",
 "period": "1y",
 "end": "2026-12-09",
-"rel": 0.0235
+"rel": 0.0237
 },
 {
 "ticker": "XLI",
@@ -3343,7 +3343,7 @@
 "name": "Financials",
 "period": "6m",
 "end": "2021-12-01",
-"rel": -0.0963
+"rel": -0.0962
 },
 {
 "ticker": "XLF",
@@ -4085,7 +4085,7 @@
 "name": "Materials",
 "period": "1d",
 "end": "2026-12-09",
-"rel": 0.012
+"rel": 0.0122
 },
 {
 "ticker": "XLB",
@@ -4169,7 +4169,7 @@
 "name": "Materials",
 "period": "1w",
 "end": "2026-12-09",
-"rel": 0.0232
+"rel": 0.0234
 },
 {
 "ticker": "XLB",
@@ -4253,7 +4253,7 @@
 "name": "Materials",
 "period": "4w",
 "end": "2026-12-09",
-"rel": 0.0131
+"rel": 0.0133
 },
 {
 "ticker": "XLB",
@@ -4337,7 +4337,7 @@
 "name": "Materials",
 "period": "3m",
 "end": "2026-12-09",
-"rel": 0.0659
+"rel": 0.0661
 },
 {
 "ticker": "XLB",
@@ -4421,7 +4421,7 @@
 "name": "Materials",
 "period": "6m",
 "end": "2026-12-09",
-"rel": 0.0484
+"rel": 0.0486
 },
 {
 "ticker": "XLB",
@@ -4505,7 +4505,7 @@
 "name": "Materials",
 "period": "1y",
 "end": "2026-12-09",
-"rel": 0.1406
+"rel": 0.1408
 },
 {
 "ticker": "XLRE",
