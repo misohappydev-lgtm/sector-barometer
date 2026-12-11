@@ -47,15 +47,15 @@
 "mood_1y": "off",
 "risk_gap_1y": -0.0002,
 "risk_best_1y": "Cash",
-"mmf_week_end": "2026-12-02",
-"mmf_total_bn": 8075.6,
-"mmf_change_1w_bn": 96.74,
-"mmf_change_4w_bn": 174.3,
-"mmf_change_13w_bn": 140.6,
-"mmf_change_26w_bn": 295.6,
-"mmf_change_1y_bn": 420.6,
+"mmf_week_end": "2026-12-09",
+"mmf_total_bn": 8090.8,
+"mmf_change_1w_bn": 15.18,
+"mmf_change_4w_bn": 74.8,
+"mmf_change_13w_bn": 111.8,
+"mmf_change_26w_bn": 201.8,
+"mmf_change_1y_bn": 435.8,
 "mmf_change_1y_since": "2025-12-10",
-"mmf_weeks": 51,
+"mmf_weeks": 52,
 "insight_mood": "Risk-off: over both 4 weeks and 3 months, money has favored bonds and cash over stocks. Leadership is defensive (Staples, Health Care, Real Estate). The S&P 500 is 9% below its high (pullback)."
 }
 ]
