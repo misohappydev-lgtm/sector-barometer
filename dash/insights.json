@@ -25,7 +25,7 @@
 "ticker": "XLC",
 "name": "Communication",
 "score": 72,
-"reason": "Beat the S&P 500 on all three timeframes (+3.9% over 3 months); 6-month trend rising (+4.6% vs the market); pullback, 7% below its high; valuation cheap (P/E higher than 24% of its own history)."
+"reason": "Beat the S&P 500 on all three timeframes (+3.8% over 3 months); 6-month trend rising (+4.6% vs the market); pullback, 7% below its high; valuation cheap (P/E higher than 24% of its own history)."
 },
 {
 "kind": "dip",
@@ -46,7 +46,7 @@
 "ticker": "XLE",
 "name": "Energy",
 "score": 33,
-"reason": "Trailed the S&P 500 on all three timeframes (-1.2% over 3 months); 6-month trend rising (+8.3% vs the market); on sale, 16% below its high; valuation fair (P/E higher than 49% of its own history)."
+"reason": "Trailed the S&P 500 on all three timeframes (-1.2% over 3 months); 6-month trend rising (+8.4% vs the market); on sale, 16% below its high; valuation fair (P/E higher than 49% of its own history)."
 },
 {
 "kind": "avoid",
@@ -81,21 +81,21 @@
 "ticker": "4w",
 "name": "Past 4 weeks",
 "score": 0,
-"reason": "Risk-off, S&P 500 -6.8%. Best vs the S&P 500: Communication (+10.0%) and Real Estate (+5.1%); worst: Tech (-3.4%) and Energy (-1.7%)."
+"reason": "Risk-off, S&P 500 -6.9%. Best vs the S&P 500: Communication (+10.0%) and Real Estate (+5.1%); worst: Tech (-3.3%) and Energy (-1.7%)."
 },
 {
 "kind": "story",
 "ticker": "1w",
 "name": "This week",
 "score": 0,
-"reason": "Risk-off, S&P 500 -3.1%. Best vs the S&P 500: Communication (+5.9%) and Real Estate (+1.3%); worst: Energy (-3.4%) and Utilities (-2.7%)."
+"reason": "Risk-off, S&P 500 -3.1%. Best vs the S&P 500: Communication (+5.9%) and Real Estate (+1.4%); worst: Energy (-3.4%) and Utilities (-2.7%)."
 },
 {
 "kind": "story",
 "ticker": "1d",
 "name": "Today",
 "score": 0,
-"reason": "Mixed, S&P 500 +0.3%. Best vs the S&P 500: Communication (+1.1%) and Tech (+0.9%); worst: Energy (-5.1%) and Utilities (-2.8%)."
+"reason": "Mixed, S&P 500 +0.2%. Best vs the S&P 500: Communication (+1.1%) and Tech (+1.0%); worst: Energy (-5.1%) and Utilities (-2.8%)."
 },
 {
 "kind": "takeaway",
