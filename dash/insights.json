@@ -1,100 +1,100 @@
 [
 {
 "kind": "strong",
-"ticker": "XLP",
-"name": "Staples",
-"score": 84,
-"reason": "Ahead over 4 weeks, 3 months, behind over 1 week; 6-month trend rising (+13.7% vs the market); valuation expensive (P/E higher than 94% of its own history)."
-},
-{
-"kind": "strong",
-"ticker": "XLV",
-"name": "Health Care",
-"score": 75,
-"reason": "Ahead over 4 weeks, 3 months, behind over 1 week; 6-month trend rising (+26.7% vs the market); pullback, 6% below its high; valuation expensive (P/E higher than 87% of its own history)."
-},
-{
-"kind": "strong",
 "ticker": "XLRE",
 "name": "Real Estate",
-"score": 75,
-"reason": "Beat the S&P 500 on all three timeframes (+9.6% over 3 months); 6-month trend rising (+6.0% vs the market); valuation fair (P/E higher than 64% of its own history)."
+"score": 81,
+"reason": "Beat the S&P 500 on all three timeframes (+10.9% over 3 months); 6-month trend rising (+6.4% vs the market); valuation fair (P/E higher than 64% of its own history)."
+},
+{
+"kind": "strong",
+"ticker": "XLP",
+"name": "Staples",
+"score": 79,
+"reason": "Beat the S&P 500 on all three timeframes (+14.6% over 3 months); 6-month trend rising (+12.9% vs the market); pullback, 5% below its high; valuation expensive (P/E higher than 94% of its own history)."
+},
+{
+"kind": "strong",
+"ticker": "XLY",
+"name": "Discretionary",
+"score": 74,
+"reason": "Beat the S&P 500 on all three timeframes (+11.8% over 3 months); 6-month trend rising (+4.5% vs the market); pullback, 8% below its high; valuation expensive (P/E higher than 73% of its own history)."
 },
 {
 "kind": "dip",
 "ticker": "XLC",
 "name": "Communication",
-"score": 64,
-"reason": "Beat the S&P 500 on all three timeframes (+3.5% over 3 months); 6-month trend rising (+5.1% vs the market); pullback, 9% below its high; valuation cheap (P/E higher than 24% of its own history)."
-},
-{
-"kind": "dip",
-"ticker": "XLB",
-"name": "Materials",
-"score": 38,
-"reason": "Ahead over 4 weeks, 3 months, behind over 1 week; 6-month trend rising (+1.6% vs the market); pullback, 9% below its high; valuation fair (P/E higher than 67% of its own history)."
+"score": 70,
+"reason": "Beat the S&P 500 on all three timeframes (+4.4% over 3 months); 6-month trend rising (+4.9% vs the market); pullback, 9% below its high; valuation cheap (P/E higher than 24% of its own history)."
 },
 {
 "kind": "avoid",
 "ticker": "XLK",
 "name": "Tech",
-"score": 21,
-"reason": "Ahead over 1 week, behind over 4 weeks, 3 months; 6-month trend falling (-13.8% vs the market); pricey dip, 24% below its high; valuation expensive (P/E higher than 72% of its own history)."
+"score": 19,
+"reason": "Ahead over 1 week, behind over 4 weeks, 3 months; 6-month trend falling (-11.4% vs the market); pricey dip, 25% below its high; valuation expensive (P/E higher than 72% of its own history)."
 },
 {
 "kind": "avoid",
 "ticker": "XLE",
 "name": "Energy",
 "score": 33,
-"reason": "Trailed the S&P 500 on all three timeframes (-3.4% over 3 months); 6-month trend rising (+14.5% vs the market); on sale, 17% below its high; valuation fair (P/E higher than 49% of its own history)."
+"reason": "Trailed the S&P 500 on all three timeframes (-2.1% over 3 months); 6-month trend rising (+13.0% vs the market); on sale, 19% below its high; valuation fair (P/E higher than 49% of its own history)."
+},
+{
+"kind": "avoid",
+"ticker": "XLB",
+"name": "Materials",
+"score": 36,
+"reason": "Ahead over 4 weeks, 3 months, behind over 1 week; 6-month trend falling (-0.5% vs the market); falling knife, 11% below its high; valuation fair (P/E higher than 67% of its own history)."
 },
 {
 "kind": "story",
 "ticker": "1y",
 "name": "Past year",
 "score": 0,
-"reason": "Risk-off, S&P 500 +2.3%. Best vs the S&P 500: Energy (+28.1%) and Health Care (+15.8%); worst: Communication (-8.0%) and Discretionary (-5.5%)."
+"reason": "Risk-off, S&P 500 +2.1%. Best vs the S&P 500: Energy (+26.6%) and Health Care (+14.0%); worst: Communication (-8.3%) and Discretionary (-7.1%)."
 },
 {
 "kind": "story",
 "ticker": "6m",
 "name": "Past 6 months",
 "score": 0,
-"reason": "Risk-off, S&P 500 -7.1%. Best vs the S&P 500: Health Care (+24.8%) and Energy (+13.4%); worst: Tech (-12.8%) and Industrials (-1.7%)."
+"reason": "Risk-off, S&P 500 -7.8%. Best vs the S&P 500: Health Care (+23.7%) and Energy (+12.0%); worst: Tech (-10.5%) and Industrials (-3.3%)."
 },
 {
 "kind": "story",
 "ticker": "3m",
 "name": "Past 3 months",
 "score": 0,
-"reason": "Risk-off, S&P 500 -7.7%. Best vs the S&P 500: Staples (+14.7%) and Health Care (+14.5%); worst: Tech (-8.8%) and Energy (-3.4%)."
+"reason": "Risk-off, S&P 500 -8.5%. Best vs the S&P 500: Staples (+14.6%) and Health Care (+13.7%); worst: Tech (-8.8%) and Energy (-2.1%)."
 },
 {
 "kind": "story",
 "ticker": "4w",
 "name": "Past 4 weeks",
 "score": 0,
-"reason": "Risk-off, S&P 500 -7.5%. Best vs the S&P 500: Communication (+7.7%) and Real Estate (+5.7%); worst: Energy (-2.7%) and Tech (-2.5%)."
+"reason": "Risk-off, S&P 500 -6.9%. Best vs the S&P 500: Communication (+8.1%) and Real Estate (+5.3%); worst: Energy (-3.6%) and Financials (-2.3%)."
 },
 {
 "kind": "story",
 "ticker": "1w",
 "name": "This week",
 "score": 0,
-"reason": "Risk-off, S&P 500 -3.3%. Best vs the S&P 500: Communication (+2.3%) and Real Estate (+1.8%); worst: Energy (-3.5%) and Materials (-1.8%)."
+"reason": "Risk-off, S&P 500 -4.9%. Best vs the S&P 500: Real Estate (+3.7%) and Discretionary (+1.9%); worst: Energy (-4.2%) and Financials (-1.4%)."
 },
 {
 "kind": "story",
 "ticker": "1d",
 "name": "Today",
 "score": 0,
-"reason": "Risk-off, S&P 500 -1.1%. Best vs the S&P 500: Utilities (+1.9%) and Discretionary (+1.2%); worst: Communication (-0.8%) and Tech (-0.7%)."
+"reason": "Risk-off, S&P 500 -1.3%. Best vs the S&P 500: Real Estate (+1.2%) and Utilities (+0.7%); worst: Energy (-1.0%) and Materials (-1.0%)."
 },
 {
 "kind": "takeaway",
 "ticker": "all",
 "name": "What it adds up to",
 "score": 0,
-"reason": "The mood has been risk-off across every timeframe. Steady leaders across the longer views: Staples, Health Care. Newer leaders (strong lately, not over the year): Communication, Real Estate. Fading former leaders: Energy."
+"reason": "The mood has been risk-off across every timeframe. Steady leaders across the longer views: Health Care, Staples. Newer leaders (strong lately, not over the year): Communication, Real Estate, Discretionary. Fading former leaders: Energy."
 }
 ]
