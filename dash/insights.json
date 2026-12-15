@@ -53,42 +53,42 @@
 "ticker": "1y",
 "name": "Past year",
 "score": 0,
-"reason": "Risk-off, S&P 500 +2.3%. Best vs the S&P 500: Energy (+28.2%) and Health Care (+15.8%); worst: Communication (-7.9%) and Discretionary (-5.4%)."
+"reason": "Risk-off, S&P 500 +2.3%. Best vs the S&P 500: Energy (+28.1%) and Health Care (+15.8%); worst: Communication (-8.0%) and Discretionary (-5.5%)."
 },
 {
 "kind": "story",
 "ticker": "6m",
 "name": "Past 6 months",
 "score": 0,
-"reason": "Risk-off, S&P 500 -7.1%. Best vs the S&P 500: Health Care (+24.8%) and Energy (+13.5%); worst: Tech (-12.8%) and Industrials (-1.6%)."
+"reason": "Risk-off, S&P 500 -7.1%. Best vs the S&P 500: Health Care (+24.8%) and Energy (+13.4%); worst: Tech (-12.8%) and Industrials (-1.7%)."
 },
 {
 "kind": "story",
 "ticker": "3m",
 "name": "Past 3 months",
 "score": 0,
-"reason": "Risk-off, S&P 500 -7.7%. Best vs the S&P 500: Staples (+14.8%) and Health Care (+14.5%); worst: Tech (-8.8%) and Energy (-3.4%)."
+"reason": "Risk-off, S&P 500 -7.7%. Best vs the S&P 500: Staples (+14.7%) and Health Care (+14.5%); worst: Tech (-8.8%) and Energy (-3.4%)."
 },
 {
 "kind": "story",
 "ticker": "4w",
 "name": "Past 4 weeks",
 "score": 0,
-"reason": "Risk-off, S&P 500 -7.6%. Best vs the S&P 500: Communication (+7.7%) and Real Estate (+5.7%); worst: Energy (-2.7%) and Tech (-2.5%)."
+"reason": "Risk-off, S&P 500 -7.5%. Best vs the S&P 500: Communication (+7.7%) and Real Estate (+5.7%); worst: Energy (-2.7%) and Tech (-2.5%)."
 },
 {
 "kind": "story",
 "ticker": "1w",
 "name": "This week",
 "score": 0,
-"reason": "Risk-off, S&P 500 -3.3%. Best vs the S&P 500: Communication (+2.3%) and Real Estate (+1.8%); worst: Energy (-3.4%) and Materials (-1.8%)."
+"reason": "Risk-off, S&P 500 -3.3%. Best vs the S&P 500: Communication (+2.3%) and Real Estate (+1.8%); worst: Energy (-3.5%) and Materials (-1.8%)."
 },
 {
 "kind": "story",
 "ticker": "1d",
 "name": "Today",
 "score": 0,
-"reason": "Risk-off, S&P 500 -1.1%. Best vs the S&P 500: Utilities (+1.9%) and Discretionary (+1.3%); worst: Communication (-0.8%) and Tech (-0.7%)."
+"reason": "Risk-off, S&P 500 -1.1%. Best vs the S&P 500: Utilities (+1.9%) and Discretionary (+1.2%); worst: Communication (-0.8%) and Tech (-0.7%)."
 },
 {
 "kind": "takeaway",
