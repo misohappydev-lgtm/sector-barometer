@@ -3,13 +3,6 @@
 "ticker": "XLK",
 "name": "Tech",
 "period": "1d",
-"end": "2026-12-01",
-"rel": 0.0144
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "1d",
 "end": "2026-12-02",
 "rel": -0.0086
 },
@@ -86,429 +79,429 @@
 {
 "ticker": "XLK",
 "name": "Tech",
-"period": "1w",
-"end": "2026-09-29",
-"rel": 0.0029
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "1w",
-"end": "2026-10-06",
-"rel": 0.0191
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "1w",
-"end": "2026-10-13",
-"rel": -0.0269
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "1w",
-"end": "2026-10-20",
-"rel": -0.0437
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "1w",
-"end": "2026-10-27",
-"rel": 0.021
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "1w",
-"end": "2026-11-03",
-"rel": -0.0486
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "1w",
-"end": "2026-11-10",
-"rel": -0.0372
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "1w",
-"end": "2026-11-17",
-"rel": -0.0101
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "1w",
-"end": "2026-11-24",
-"rel": -0.0191
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "1w",
-"end": "2026-12-02",
-"rel": 0.0165
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "1w",
-"end": "2026-12-09",
-"rel": -0.0004
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "1w",
-"end": "2026-12-16",
-"rel": 0.0125
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "4w",
-"end": "2026-02-02",
-"rel": -0.0113
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "4w",
-"end": "2026-03-03",
-"rel": -0.0317
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "4w",
-"end": "2026-03-31",
-"rel": 0.0092
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "4w",
-"end": "2026-04-29",
-"rel": 0.103
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "4w",
-"end": "2026-05-28",
-"rel": 0.1139
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "4w",
-"end": "2026-06-26",
-"rel": 0.0019
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "4w",
-"end": "2026-07-27",
-"rel": -0.0515
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "4w",
-"end": "2026-08-24",
-"rel": 0.0
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "4w",
-"end": "2026-09-22",
-"rel": 0.0759
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "4w",
-"end": "2026-10-20",
-"rel": -0.0496
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "4w",
-"end": "2026-11-17",
-"rel": -0.072
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "4w",
-"end": "2026-12-16",
-"rel": 0.0084
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "3m",
-"end": "2024-03-13",
-"rel": -0.0103
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "3m",
-"end": "2024-06-12",
-"rel": 0.0274
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "3m",
-"end": "2024-09-12",
-"rel": -0.0597
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "3m",
-"end": "2024-12-11",
-"rel": 0.0034
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "3m",
-"end": "2025-03-17",
-"rel": -0.0353
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "3m",
-"end": "2025-06-16",
-"rel": 0.0643
-},
-{
-"ticker": "XLK",
-"name": "Tech",
-"period": "3m",
-"end": "2025-09-16",
+"period": "1d",
+"end": "2026-12-17",
 "rel": 0.0242
 },
 {
 "ticker": "XLK",
 "name": "Tech",
-"period": "3m",
-"end": "2025-12-15",
-"rel": 0.012
+"period": "1w",
+"end": "2026-09-30",
+"rel": 0.0088
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "1w",
+"end": "2026-10-07",
+"rel": 0.0097
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "1w",
+"end": "2026-10-14",
+"rel": -0.0446
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "1w",
+"end": "2026-10-21",
+"rel": -0.0145
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "1w",
+"end": "2026-10-28",
+"rel": 0.0141
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "1w",
+"end": "2026-11-04",
+"rel": -0.0688
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "1w",
+"end": "2026-11-11",
+"rel": -0.003
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "1w",
+"end": "2026-11-18",
+"rel": -0.0215
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "1w",
+"end": "2026-11-25",
+"rel": -0.0305
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "1w",
+"end": "2026-12-03",
+"rel": 0.0412
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "1w",
+"end": "2026-12-10",
+"rel": -0.0289
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "1w",
+"end": "2026-12-17",
+"rel": 0.051
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "4w",
+"end": "2026-02-03",
+"rel": -0.0202
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "4w",
+"end": "2026-03-04",
+"rel": -0.0094
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "4w",
+"end": "2026-04-01",
+"rel": 0.007
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "4w",
+"end": "2026-04-30",
+"rel": 0.0855
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "4w",
+"end": "2026-05-29",
+"rel": 0.145
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "4w",
+"end": "2026-06-29",
+"rel": -0.0103
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "4w",
+"end": "2026-07-28",
+"rel": -0.077
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "4w",
+"end": "2026-08-25",
+"rel": 0.0284
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "4w",
+"end": "2026-09-23",
+"rel": 0.0711
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "4w",
+"end": "2026-10-21",
+"rel": -0.0417
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "4w",
+"end": "2026-11-18",
+"rel": -0.0757
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "4w",
+"end": "2026-12-17",
+"rel": 0.0255
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "3m",
-"end": "2026-03-18",
-"rel": -0.0035
+"end": "2024-03-14",
+"rel": -0.0101
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "3m",
-"end": "2026-06-17",
-"rel": 0.2251
+"end": "2024-06-13",
+"rel": 0.0315
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "3m",
-"end": "2026-09-17",
-"rel": -0.0185
+"end": "2024-09-13",
+"rel": -0.0658
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "3m",
-"end": "2026-12-16",
-"rel": -0.0818
+"end": "2024-12-12",
+"rel": 0.0031
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "3m",
+"end": "2025-03-18",
+"rel": -0.0387
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "3m",
+"end": "2025-06-17",
+"rel": 0.0712
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "3m",
+"end": "2025-09-17",
+"rel": 0.0202
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "3m",
+"end": "2025-12-16",
+"rel": 0.0191
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "3m",
+"end": "2026-03-19",
+"rel": -0.0023
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "3m",
+"end": "2026-06-18",
+"rel": 0.2469
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "3m",
+"end": "2026-09-18",
+"rel": -0.031
+},
+{
+"ticker": "XLK",
+"name": "Tech",
+"period": "3m",
+"end": "2026-12-17",
+"rel": -0.0702
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "6m",
-"end": "2021-06-10",
-"rel": -0.0351
+"end": "2021-06-11",
+"rel": -0.0189
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "6m",
-"end": "2021-12-08",
-"rel": 0.1169
+"end": "2021-12-09",
+"rel": 0.1057
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "6m",
-"end": "2022-06-09",
-"rel": -0.0711
+"end": "2022-06-10",
+"rel": -0.0739
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "6m",
-"end": "2022-12-08",
-"rel": -0.0243
+"end": "2022-12-09",
+"rel": -0.0138
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "6m",
-"end": "2023-06-12",
-"rel": 0.1903
+"end": "2023-06-13",
+"rel": 0.1905
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "6m",
-"end": "2023-12-11",
-"rel": 0.0421
+"end": "2023-12-12",
+"rel": 0.0448
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "6m",
-"end": "2024-06-12",
-"rel": 0.0196
+"end": "2024-06-13",
+"rel": 0.0241
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "6m",
-"end": "2024-12-11",
-"rel": -0.0617
+"end": "2024-12-12",
+"rel": -0.0679
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "6m",
-"end": "2025-06-16",
-"rel": 0.0203
+"end": "2025-06-17",
+"rel": 0.0222
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "6m",
-"end": "2025-12-15",
-"rel": 0.0385
+"end": "2025-12-16",
+"rel": 0.0423
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "6m",
-"end": "2026-06-17",
-"rel": 0.2146
+"end": "2026-06-18",
+"rel": 0.2375
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "6m",
-"end": "2026-12-16",
-"rel": -0.0998
+"end": "2026-12-17",
+"rel": -0.0989
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "1y",
-"end": "2015-12-07",
-"rel": 0.0504
+"end": "2015-12-08",
+"rel": 0.0588
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "1y",
-"end": "2016-12-06",
-"rel": -0.0004
+"end": "2016-12-07",
+"rel": 0.0013
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "1y",
-"end": "2017-12-06",
-"rel": 0.1404
+"end": "2017-12-07",
+"rel": 0.1353
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "1y",
-"end": "2018-12-07",
-"rel": 0.0216
+"end": "2018-12-10",
+"rel": 0.0307
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "1y",
-"end": "2019-12-09",
-"rel": 0.1562
+"end": "2019-12-10",
+"rel": 0.1423
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "1y",
-"end": "2020-12-08",
-"rel": 0.2701
+"end": "2020-12-09",
+"rel": 0.2502
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "1y",
-"end": "2021-12-08",
-"rel": 0.0914
+"end": "2021-12-09",
+"rel": 0.1003
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "1y",
-"end": "2022-12-08",
-"rel": -0.09
+"end": "2022-12-09",
+"rel": -0.0857
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "1y",
-"end": "2023-12-11",
-"rel": 0.2585
+"end": "2023-12-12",
+"rel": 0.2627
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "1y",
-"end": "2024-12-11",
-"rel": -0.0519
+"end": "2024-12-12",
+"rel": -0.0546
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "1y",
-"end": "2025-12-15",
-"rel": 0.0623
+"end": "2025-12-16",
+"rel": 0.0684
 },
 {
 "ticker": "XLK",
 "name": "Tech",
 "period": "1y",
-"end": "2026-12-16",
-"rel": 0.072
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "1d",
-"end": "2026-12-01",
-"rel": 0.01
+"end": "2026-12-17",
+"rel": 0.0961
 },
 {
 "ticker": "XLI",
@@ -590,429 +583,429 @@
 {
 "ticker": "XLI",
 "name": "Industrials",
-"period": "1w",
-"end": "2026-09-29",
-"rel": 0.0052
+"period": "1d",
+"end": "2026-12-17",
+"rel": -0.0109
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
 "period": "1w",
-"end": "2026-10-06",
-"rel": -0.005
+"end": "2026-09-30",
+"rel": -0.0116
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
 "period": "1w",
-"end": "2026-10-13",
-"rel": -0.0156
+"end": "2026-10-07",
+"rel": -0.014
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
 "period": "1w",
-"end": "2026-10-20",
-"rel": 0.0004
+"end": "2026-10-14",
+"rel": 0.005
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
 "period": "1w",
-"end": "2026-10-27",
-"rel": 0.0059
+"end": "2026-10-21",
+"rel": 0.0031
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
 "period": "1w",
-"end": "2026-11-03",
-"rel": 0.0401
+"end": "2026-10-28",
+"rel": 0.0021
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
 "period": "1w",
-"end": "2026-11-10",
-"rel": -0.0092
+"end": "2026-11-04",
+"rel": 0.0129
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
 "period": "1w",
-"end": "2026-11-17",
-"rel": -0.0003
+"end": "2026-11-11",
+"rel": 0.018
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
 "period": "1w",
-"end": "2026-11-24",
-"rel": -0.0004
+"end": "2026-11-18",
+"rel": 0.0021
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
 "period": "1w",
-"end": "2026-12-02",
-"rel": 0.0294
+"end": "2026-11-25",
+"rel": 0.0081
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
 "period": "1w",
-"end": "2026-12-09",
-"rel": 0.0056
+"end": "2026-12-03",
+"rel": 0.026
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
 "period": "1w",
-"end": "2026-12-16",
-"rel": -0.0107
+"end": "2026-12-10",
+"rel": -0.0088
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
-"period": "4w",
-"end": "2026-02-02",
-"rel": 0.0425
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "4w",
-"end": "2026-03-03",
-"rel": 0.0689
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "4w",
-"end": "2026-03-31",
-"rel": -0.0341
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "4w",
-"end": "2026-04-29",
-"rel": -0.0435
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "4w",
-"end": "2026-05-28",
-"rel": -0.0377
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "4w",
-"end": "2026-06-26",
-"rel": 0.0766
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "4w",
-"end": "2026-07-27",
-"rel": -0.0028
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "4w",
-"end": "2026-08-24",
-"rel": -0.0559
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "4w",
-"end": "2026-09-22",
-"rel": -0.0617
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "4w",
-"end": "2026-10-20",
+"period": "1w",
+"end": "2026-12-17",
 "rel": -0.0148
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
 "period": "4w",
-"end": "2026-11-17",
-"rel": 0.0353
+"end": "2026-02-03",
+"rel": 0.0542
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
 "period": "4w",
-"end": "2026-12-16",
-"rel": 0.0214
+"end": "2026-03-04",
+"rel": 0.048
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
-"period": "3m",
-"end": "2024-03-13",
-"rel": -0.0013
+"period": "4w",
+"end": "2026-04-01",
+"rel": -0.0219
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
-"period": "3m",
-"end": "2024-06-12",
-"rel": -0.0442
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "3m",
-"end": "2024-09-12",
-"rel": 0.017
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "3m",
-"end": "2024-12-11",
-"rel": -0.0135
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "3m",
-"end": "2025-03-17",
-"rel": 0.0266
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "3m",
-"end": "2025-06-16",
-"rel": 0.0179
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "3m",
-"end": "2025-09-16",
-"rel": -0.038
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "3m",
-"end": "2025-12-15",
-"rel": 0.004
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "3m",
-"end": "2026-03-18",
-"rel": 0.0813
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "3m",
-"end": "2026-06-17",
-"rel": -0.0329
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "3m",
-"end": "2026-09-17",
-"rel": -0.0885
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "3m",
-"end": "2026-12-16",
-"rel": 0.0348
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "6m",
-"end": "2021-06-10",
-"rel": 0.0133
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "6m",
-"end": "2021-12-08",
-"rel": -0.0902
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "6m",
-"end": "2022-06-09",
-"rel": 0.035
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "6m",
-"end": "2022-12-08",
-"rel": 0.0816
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "6m",
-"end": "2023-06-12",
-"rel": -0.0624
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "6m",
-"end": "2023-12-11",
-"rel": 0.0025
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "6m",
-"end": "2024-06-12",
-"rel": -0.0509
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "6m",
-"end": "2024-12-11",
-"rel": 0.0043
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "6m",
-"end": "2025-06-16",
-"rel": 0.0456
-},
-{
-"ticker": "XLI",
-"name": "Industrials",
-"period": "6m",
-"end": "2025-12-15",
+"period": "4w",
+"end": "2026-04-30",
 "rel": -0.0351
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
-"period": "6m",
-"end": "2026-06-17",
-"rel": 0.0565
+"period": "4w",
+"end": "2026-05-29",
+"rel": -0.0609
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "4w",
+"end": "2026-06-29",
+"rel": 0.0762
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "4w",
+"end": "2026-07-28",
+"rel": -0.0013
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "4w",
+"end": "2026-08-25",
+"rel": -0.0562
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "4w",
+"end": "2026-09-23",
+"rel": -0.0489
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "4w",
+"end": "2026-10-21",
+"rel": -0.0174
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "4w",
+"end": "2026-11-18",
+"rel": 0.0338
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "4w",
+"end": "2026-12-17",
+"rel": 0.0091
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "3m",
+"end": "2024-03-14",
+"rel": -0.0038
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "3m",
+"end": "2024-06-13",
+"rel": -0.0506
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "3m",
+"end": "2024-09-13",
+"rel": 0.0312
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "3m",
+"end": "2024-12-12",
+"rel": -0.0199
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "3m",
+"end": "2025-03-18",
+"rel": 0.0305
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "3m",
+"end": "2025-06-17",
+"rel": 0.0159
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "3m",
+"end": "2025-09-17",
+"rel": -0.0429
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "3m",
+"end": "2025-12-16",
+"rel": 0.0041
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "3m",
+"end": "2026-03-19",
+"rel": 0.0801
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "3m",
+"end": "2026-06-18",
+"rel": -0.032
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "3m",
+"end": "2026-09-18",
+"rel": -0.0819
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "3m",
+"end": "2026-12-17",
+"rel": 0.0226
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
 "period": "6m",
-"end": "2026-12-16",
-"rel": -0.0482
+"end": "2021-06-11",
+"rel": 0.0007
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "6m",
+"end": "2021-12-09",
+"rel": -0.0861
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "6m",
+"end": "2022-06-10",
+"rel": 0.0306
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "6m",
+"end": "2022-12-09",
+"rel": 0.0832
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "6m",
+"end": "2023-06-13",
+"rel": -0.0572
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "6m",
+"end": "2023-12-12",
+"rel": -0.0028
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "6m",
+"end": "2024-06-13",
+"rel": -0.0602
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "6m",
+"end": "2024-12-12",
+"rel": 0.0124
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "6m",
+"end": "2025-06-17",
+"rel": 0.0479
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "6m",
+"end": "2025-12-16",
+"rel": -0.04
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "6m",
+"end": "2026-06-18",
+"rel": 0.0574
+},
+{
+"ticker": "XLI",
+"name": "Industrials",
+"period": "6m",
+"end": "2026-12-17",
+"rel": -0.0561
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
 "period": "1y",
-"end": "2015-12-07",
-"rel": -0.0541
+"end": "2015-12-08",
+"rel": -0.059
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
 "period": "1y",
-"end": "2016-12-06",
-"rel": 0.0971
+"end": "2016-12-07",
+"rel": 0.1172
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
 "period": "1y",
-"end": "2017-12-06",
-"rel": -0.0159
+"end": "2017-12-07",
+"rel": -0.015
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
 "period": "1y",
-"end": "2018-12-07",
-"rel": -0.0793
+"end": "2018-12-10",
+"rel": -0.0843
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
 "period": "1y",
-"end": "2019-12-09",
-"rel": -0.001
+"end": "2019-12-10",
+"rel": -0.0019
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
 "period": "1y",
-"end": "2020-12-08",
-"rel": -0.0746
+"end": "2020-12-09",
+"rel": -0.0612
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
 "period": "1y",
-"end": "2021-12-08",
-"rel": -0.0903
+"end": "2021-12-09",
+"rel": -0.0996
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
 "period": "1y",
-"end": "2022-12-08",
-"rel": 0.1079
+"end": "2022-12-09",
+"rel": 0.1036
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
 "period": "1y",
-"end": "2023-12-11",
+"end": "2023-12-12",
 "rel": -0.0643
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
 "period": "1y",
-"end": "2024-12-11",
-"rel": -0.0526
+"end": "2024-12-12",
+"rel": -0.0537
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
 "period": "1y",
-"end": "2025-12-15",
-"rel": 0.0152
+"end": "2025-12-16",
+"rel": 0.013
 },
 {
 "ticker": "XLI",
 "name": "Industrials",
 "period": "1y",
-"end": "2026-12-16",
-"rel": -0.0021
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "1d",
-"end": "2026-12-01",
-"rel": 0.0056
+"end": "2026-12-17",
+"rel": -0.0101
 },
 {
 "ticker": "XLE",
@@ -1094,429 +1087,429 @@
 {
 "ticker": "XLE",
 "name": "Energy",
-"period": "1w",
-"end": "2026-09-29",
-"rel": 0.008
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "1w",
-"end": "2026-10-06",
-"rel": 0.0164
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "1w",
-"end": "2026-10-13",
-"rel": 0.0555
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "1w",
-"end": "2026-10-20",
-"rel": 0.023
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "1w",
-"end": "2026-10-27",
-"rel": 0.0027
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "1w",
-"end": "2026-11-03",
-"rel": -0.0025
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "1w",
-"end": "2026-11-10",
-"rel": -0.0612
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "1w",
-"end": "2026-11-17",
-"rel": 0.0418
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "1w",
-"end": "2026-11-24",
-"rel": -0.0273
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "1w",
-"end": "2026-12-02",
-"rel": 0.0248
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "1w",
-"end": "2026-12-09",
-"rel": 0.0062
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "1w",
-"end": "2026-12-16",
-"rel": -0.0502
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "4w",
-"end": "2026-02-02",
-"rel": 0.0785
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "4w",
-"end": "2026-03-03",
-"rel": 0.151
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "4w",
-"end": "2026-03-31",
-"rel": 0.1324
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "4w",
-"end": "2026-04-29",
-"rel": -0.1306
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "4w",
-"end": "2026-05-28",
-"rel": -0.0957
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "4w",
-"end": "2026-06-26",
-"rel": -0.0163
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "4w",
-"end": "2026-07-27",
-"rel": 0.0701
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "4w",
-"end": "2026-08-24",
-"rel": 0.0484
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "4w",
-"end": "2026-09-22",
-"rel": -0.0308
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "4w",
-"end": "2026-10-20",
-"rel": 0.1058
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "4w",
-"end": "2026-11-17",
-"rel": -0.0202
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "4w",
-"end": "2026-12-16",
-"rel": -0.0478
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "3m",
-"end": "2024-03-13",
-"rel": -0.0133
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "3m",
-"end": "2024-06-12",
-"rel": -0.0538
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "3m",
-"end": "2024-09-12",
-"rel": -0.0777
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "3m",
-"end": "2024-12-11",
-"rel": -0.0189
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "3m",
-"end": "2025-03-17",
-"rel": 0.0804
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "3m",
-"end": "2025-06-16",
-"rel": -0.0951
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "3m",
-"end": "2025-09-16",
-"rel": -0.0679
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "3m",
-"end": "2025-12-15",
-"rel": -0.019
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "3m",
-"end": "2026-03-18",
-"rel": 0.3295
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "3m",
-"end": "2026-06-17",
-"rel": -0.1815
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "3m",
-"end": "2026-09-17",
-"rel": 0.1561
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "3m",
-"end": "2026-12-16",
-"rel": -0.0229
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "6m",
-"end": "2021-06-10",
-"rel": 0.2602
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "6m",
-"end": "2021-12-08",
-"rel": -0.062
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "6m",
-"end": "2022-06-09",
-"rel": 0.751
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "6m",
-"end": "2022-12-08",
-"rel": -0.0354
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "6m",
-"end": "2023-06-12",
-"rel": -0.1336
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "6m",
-"end": "2023-12-11",
-"rel": -0.034
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "6m",
-"end": "2024-06-12",
-"rel": -0.0736
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "6m",
-"end": "2024-12-11",
-"rel": -0.1028
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "6m",
-"end": "2025-06-16",
-"rel": -0.011
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "6m",
-"end": "2025-12-15",
-"rel": -0.0898
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "6m",
-"end": "2026-06-17",
-"rel": 0.1334
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "6m",
-"end": "2026-12-16",
-"rel": 0.1156
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "1y",
-"end": "2015-12-07",
-"rel": -0.2255
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "1y",
-"end": "2016-12-06",
-"rel": 0.1589
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "1y",
-"end": "2017-12-06",
-"rel": -0.2742
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "1y",
-"end": "2018-12-07",
-"rel": -0.0576
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "1y",
-"end": "2019-12-09",
-"rel": -0.2501
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "1y",
-"end": "2020-12-08",
-"rel": -0.4632
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "1y",
-"end": "2021-12-08",
-"rel": 0.2027
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "1y",
-"end": "2022-12-08",
-"rel": 0.6904
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "1y",
-"end": "2023-12-11",
-"rel": -0.1764
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "1y",
-"end": "2024-12-11",
-"rel": -0.1969
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "1y",
-"end": "2025-12-15",
-"rel": -0.1012
-},
-{
-"ticker": "XLE",
-"name": "Energy",
-"period": "1y",
-"end": "2026-12-16",
-"rel": 0.2679
-},
-{
-"ticker": "XLU",
-"name": "Utilities",
 "period": "1d",
-"end": "2026-12-01",
-"rel": -0.0008
+"end": "2026-12-17",
+"rel": -0.0067
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "1w",
+"end": "2026-09-30",
+"rel": -0.0072
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "1w",
+"end": "2026-10-07",
+"rel": 0.0111
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "1w",
+"end": "2026-10-14",
+"rel": 0.0772
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "1w",
+"end": "2026-10-21",
+"rel": 0.0033
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "1w",
+"end": "2026-10-28",
+"rel": 0.0053
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "1w",
+"end": "2026-11-04",
+"rel": -0.0649
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "1w",
+"end": "2026-11-11",
+"rel": 0.0068
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "1w",
+"end": "2026-11-18",
+"rel": 0.0061
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "1w",
+"end": "2026-11-25",
+"rel": 0.0121
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "1w",
+"end": "2026-12-03",
+"rel": 0.0003
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "1w",
+"end": "2026-12-10",
+"rel": 0.0317
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "1w",
+"end": "2026-12-17",
+"rel": -0.0723
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "4w",
+"end": "2026-02-03",
+"rel": 0.0993
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "4w",
+"end": "2026-03-04",
+"rel": 0.0939
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "4w",
+"end": "2026-04-01",
+"rel": 0.0973
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "4w",
+"end": "2026-04-30",
+"rel": -0.0853
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "4w",
+"end": "2026-05-29",
+"rel": -0.109
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "4w",
+"end": "2026-06-29",
+"rel": -0.0233
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "4w",
+"end": "2026-07-28",
+"rel": 0.0747
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "4w",
+"end": "2026-08-25",
+"rel": 0.0442
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "4w",
+"end": "2026-09-23",
+"rel": 0.006
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "4w",
+"end": "2026-10-21",
+"rel": 0.086
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "4w",
+"end": "2026-11-18",
+"rel": -0.0453
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "4w",
+"end": "2026-12-17",
+"rel": -0.0272
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "3m",
+"end": "2024-03-14",
+"rel": 0.021
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "3m",
+"end": "2024-06-13",
+"rel": -0.0772
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "3m",
+"end": "2024-09-13",
+"rel": -0.0667
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "3m",
+"end": "2024-12-12",
+"rel": -0.0223
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "3m",
+"end": "2025-03-18",
+"rel": 0.0957
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "3m",
+"end": "2025-06-17",
+"rel": -0.0901
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "3m",
+"end": "2025-09-17",
+"rel": -0.0832
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "3m",
+"end": "2025-12-16",
+"rel": -0.0508
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "3m",
+"end": "2026-03-19",
+"rel": 0.3917
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "3m",
+"end": "2026-06-18",
+"rel": -0.226
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "3m",
+"end": "2026-09-18",
+"rel": 0.1821
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "3m",
+"end": "2026-12-17",
+"rel": -0.026
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "6m",
+"end": "2021-06-11",
+"rel": 0.2399
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "6m",
+"end": "2021-12-09",
+"rel": -0.0571
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "6m",
+"end": "2022-06-10",
+"rel": 0.7552
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "6m",
+"end": "2022-12-09",
+"rel": -0.0647
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "6m",
+"end": "2023-06-13",
+"rel": -0.1204
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "6m",
+"end": "2023-12-12",
+"rel": -0.0509
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "6m",
+"end": "2024-06-13",
+"rel": -0.0654
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "6m",
+"end": "2024-12-12",
+"rel": -0.0936
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "6m",
+"end": "2025-06-17",
+"rel": 0.0097
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "6m",
+"end": "2025-12-16",
+"rel": -0.1378
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "6m",
+"end": "2026-06-18",
+"rel": 0.1368
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "6m",
+"end": "2026-12-17",
+"rel": 0.1406
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "1y",
+"end": "2015-12-08",
+"rel": -0.2004
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "1y",
+"end": "2016-12-07",
+"rel": 0.1602
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "1y",
+"end": "2017-12-07",
+"rel": -0.267
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "1y",
+"end": "2018-12-10",
+"rel": -0.0741
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "1y",
+"end": "2019-12-10",
+"rel": -0.2292
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "1y",
+"end": "2020-12-09",
+"rel": -0.4536
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "1y",
+"end": "2021-12-09",
+"rel": 0.1851
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "1y",
+"end": "2022-12-09",
+"rel": 0.6651
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "1y",
+"end": "2023-12-12",
+"rel": -0.1798
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "1y",
+"end": "2024-12-12",
+"rel": -0.1775
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "1y",
+"end": "2025-12-16",
+"rel": -0.1274
+},
+{
+"ticker": "XLE",
+"name": "Energy",
+"period": "1y",
+"end": "2026-12-17",
+"rel": 0.3072
 },
 {
 "ticker": "XLU",
@@ -1598,429 +1591,429 @@
 {
 "ticker": "XLU",
 "name": "Utilities",
-"period": "1w",
-"end": "2026-09-29",
-"rel": -0.0084
+"period": "1d",
+"end": "2026-12-17",
+"rel": -0.0148
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "1w",
-"end": "2026-10-06",
-"rel": 0.017
+"end": "2026-09-30",
+"rel": -0.0011
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "1w",
-"end": "2026-10-13",
-"rel": 0.0186
+"end": "2026-10-07",
+"rel": 0.0242
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "1w",
-"end": "2026-10-20",
-"rel": 0.0118
+"end": "2026-10-14",
+"rel": 0.0237
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "1w",
-"end": "2026-10-27",
-"rel": 0.0224
+"end": "2026-10-21",
+"rel": 0.0022
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "1w",
-"end": "2026-11-03",
-"rel": 0.0332
+"end": "2026-10-28",
+"rel": 0.0127
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "1w",
-"end": "2026-11-10",
-"rel": 0.013
+"end": "2026-11-04",
+"rel": 0.0335
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "1w",
-"end": "2026-11-17",
-"rel": 0.0162
+"end": "2026-11-11",
+"rel": 0.0139
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "1w",
-"end": "2026-11-24",
-"rel": 0.0182
+"end": "2026-11-18",
+"rel": 0.0328
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "1w",
-"end": "2026-12-02",
-"rel": -0.0026
+"end": "2026-11-25",
+"rel": 0.0199
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "1w",
-"end": "2026-12-09",
-"rel": 0.0016
+"end": "2026-12-03",
+"rel": -0.0075
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "1w",
-"end": "2026-12-16",
-"rel": -0.0008
+"end": "2026-12-10",
+"rel": 0.0086
+},
+{
+"ticker": "XLU",
+"name": "Utilities",
+"period": "1w",
+"end": "2026-12-17",
+"rel": -0.0258
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "4w",
-"end": "2026-02-02",
-"rel": -0.0309
+"end": "2026-02-03",
+"rel": 0.01
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "4w",
-"end": "2026-03-03",
-"rel": 0.1261
+"end": "2026-03-04",
+"rel": 0.0996
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "4w",
-"end": "2026-03-31",
-"rel": 0.0232
+"end": "2026-04-01",
+"rel": 0.0233
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "4w",
-"end": "2026-04-29",
-"rel": -0.0987
-},
-{
-"ticker": "XLU",
-"name": "Utilities",
-"period": "4w",
-"end": "2026-05-28",
-"rel": -0.0834
-},
-{
-"ticker": "XLU",
-"name": "Utilities",
-"period": "4w",
-"end": "2026-06-26",
-"rel": 0.0732
-},
-{
-"ticker": "XLU",
-"name": "Utilities",
-"period": "4w",
-"end": "2026-07-27",
-"rel": -0.0251
-},
-{
-"ticker": "XLU",
-"name": "Utilities",
-"period": "4w",
-"end": "2026-08-24",
-"rel": -0.0868
-},
-{
-"ticker": "XLU",
-"name": "Utilities",
-"period": "4w",
-"end": "2026-09-22",
-"rel": -0.0708
-},
-{
-"ticker": "XLU",
-"name": "Utilities",
-"period": "4w",
-"end": "2026-10-20",
-"rel": 0.0389
-},
-{
-"ticker": "XLU",
-"name": "Utilities",
-"period": "4w",
-"end": "2026-11-17",
-"rel": 0.0844
-},
-{
-"ticker": "XLU",
-"name": "Utilities",
-"period": "4w",
-"end": "2026-12-16",
-"rel": 0.0159
-},
-{
-"ticker": "XLU",
-"name": "Utilities",
-"period": "3m",
-"end": "2024-03-13",
-"rel": -0.111
-},
-{
-"ticker": "XLU",
-"name": "Utilities",
-"period": "3m",
-"end": "2024-06-12",
-"rel": 0.0516
-},
-{
-"ticker": "XLU",
-"name": "Utilities",
-"period": "3m",
-"end": "2024-09-12",
-"rel": 0.0801
-},
-{
-"ticker": "XLU",
-"name": "Utilities",
-"period": "3m",
-"end": "2024-12-11",
+"end": "2026-04-30",
 "rel": -0.0807
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
-"period": "3m",
-"end": "2025-03-17",
-"rel": 0.0919
+"period": "4w",
+"end": "2026-05-29",
+"rel": -0.1045
+},
+{
+"ticker": "XLU",
+"name": "Utilities",
+"period": "4w",
+"end": "2026-06-29",
+"rel": 0.0606
+},
+{
+"ticker": "XLU",
+"name": "Utilities",
+"period": "4w",
+"end": "2026-07-28",
+"rel": -0.0107
+},
+{
+"ticker": "XLU",
+"name": "Utilities",
+"period": "4w",
+"end": "2026-08-25",
+"rel": -0.0824
+},
+{
+"ticker": "XLU",
+"name": "Utilities",
+"period": "4w",
+"end": "2026-09-23",
+"rel": -0.0804
+},
+{
+"ticker": "XLU",
+"name": "Utilities",
+"period": "4w",
+"end": "2026-10-21",
+"rel": 0.0497
+},
+{
+"ticker": "XLU",
+"name": "Utilities",
+"period": "4w",
+"end": "2026-11-18",
+"rel": 0.0924
+},
+{
+"ticker": "XLU",
+"name": "Utilities",
+"period": "4w",
+"end": "2026-12-17",
+"rel": -0.0038
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "3m",
-"end": "2025-06-16",
-"rel": -0.0356
+"end": "2024-03-14",
+"rel": -0.1077
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "3m",
-"end": "2025-09-16",
-"rel": -0.0526
+"end": "2024-06-13",
+"rel": 0.0588
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "3m",
-"end": "2025-12-15",
-"rel": -0.0
+"end": "2024-09-13",
+"rel": 0.0899
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "3m",
-"end": "2026-03-18",
-"rel": 0.1148
+"end": "2024-12-12",
+"rel": -0.084
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "3m",
-"end": "2026-06-17",
-"rel": -0.1652
+"end": "2025-03-18",
+"rel": 0.0906
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "3m",
-"end": "2026-09-17",
-"rel": -0.0882
+"end": "2025-06-17",
+"rel": -0.0394
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "3m",
-"end": "2026-12-16",
-"rel": 0.0987
+"end": "2025-09-17",
+"rel": -0.0494
+},
+{
+"ticker": "XLU",
+"name": "Utilities",
+"period": "3m",
+"end": "2025-12-16",
+"rel": -0.0053
+},
+{
+"ticker": "XLU",
+"name": "Utilities",
+"period": "3m",
+"end": "2026-03-19",
+"rel": 0.1146
+},
+{
+"ticker": "XLU",
+"name": "Utilities",
+"period": "3m",
+"end": "2026-06-18",
+"rel": -0.1693
+},
+{
+"ticker": "XLU",
+"name": "Utilities",
+"period": "3m",
+"end": "2026-09-18",
+"rel": -0.0985
+},
+{
+"ticker": "XLU",
+"name": "Utilities",
+"period": "3m",
+"end": "2026-12-17",
+"rel": 0.103
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "6m",
-"end": "2021-06-10",
-"rel": -0.082
+"end": "2021-06-11",
+"rel": -0.09
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "6m",
-"end": "2021-12-08",
-"rel": -0.0554
+"end": "2021-12-09",
+"rel": -0.0498
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "6m",
-"end": "2022-06-09",
-"rel": 0.1984
+"end": "2022-06-10",
+"rel": 0.211
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "6m",
-"end": "2022-12-08",
-"rel": 0.0097
+"end": "2022-12-09",
+"rel": -0.0099
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "6m",
-"end": "2023-06-12",
-"rel": -0.1587
+"end": "2023-06-13",
+"rel": -0.1696
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "6m",
-"end": "2023-12-11",
-"rel": -0.0941
+"end": "2023-12-12",
+"rel": -0.0957
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "6m",
-"end": "2024-06-12",
-"rel": -0.0647
+"end": "2024-06-13",
+"rel": -0.0546
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "6m",
-"end": "2024-12-11",
-"rel": -0.0029
+"end": "2024-12-12",
+"rel": 0.0021
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "6m",
-"end": "2025-06-16",
-"rel": 0.0613
+"end": "2025-06-17",
+"rel": 0.0565
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "6m",
-"end": "2025-12-15",
-"rel": -0.0544
+"end": "2025-12-16",
+"rel": -0.0566
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "6m",
-"end": "2026-06-17",
-"rel": -0.051
+"end": "2026-06-18",
+"rel": -0.054
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "6m",
-"end": "2026-12-16",
-"rel": 0.0125
+"end": "2026-12-17",
+"rel": 0.0023
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "1y",
-"end": "2015-12-07",
-"rel": -0.0586
+"end": "2015-12-08",
+"rel": -0.0676
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "1y",
-"end": "2016-12-06",
-"rel": 0.0477
+"end": "2016-12-07",
+"rel": 0.0425
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "1y",
-"end": "2017-12-06",
-"rel": 0.0169
+"end": "2017-12-07",
+"rel": 0.0152
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "1y",
-"end": "2018-12-07",
-"rel": 0.0322
+"end": "2018-12-10",
+"rel": 0.0336
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "1y",
-"end": "2019-12-09",
-"rel": -0.0632
+"end": "2019-12-10",
+"rel": -0.062
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "1y",
-"end": "2020-12-08",
-"rel": -0.1738
+"end": "2020-12-09",
+"rel": -0.166
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "1y",
-"end": "2021-12-08",
-"rel": -0.1508
+"end": "2021-12-09",
+"rel": -0.1531
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "1y",
-"end": "2022-12-08",
-"rel": 0.2078
+"end": "2022-12-09",
+"rel": 0.2043
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "1y",
-"end": "2023-12-11",
-"rel": -0.2592
+"end": "2023-12-12",
+"rel": -0.2725
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "1y",
-"end": "2024-12-11",
-"rel": -0.0762
+"end": "2024-12-12",
+"rel": -0.0588
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "1y",
-"end": "2025-12-15",
-"rel": 0.012
+"end": "2025-12-16",
+"rel": 0.005
 },
 {
 "ticker": "XLU",
 "name": "Utilities",
 "period": "1y",
-"end": "2026-12-16",
-"rel": -0.0351
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "1d",
-"end": "2026-12-01",
-"rel": -0.0111
+"end": "2026-12-17",
+"rel": -0.0497
 },
 {
 "ticker": "XLB",
@@ -2102,1913 +2095,429 @@
 {
 "ticker": "XLB",
 "name": "Materials",
-"period": "1w",
-"end": "2026-09-29",
-"rel": -0.0164
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "1w",
-"end": "2026-10-06",
-"rel": -0.0067
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "1w",
-"end": "2026-10-13",
-"rel": 0.0012
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "1w",
-"end": "2026-10-20",
-"rel": 0.0419
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "1w",
-"end": "2026-10-27",
-"rel": 0.0099
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "1w",
-"end": "2026-11-03",
-"rel": 0.0355
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "1w",
-"end": "2026-11-10",
-"rel": 0.0108
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "1w",
-"end": "2026-11-17",
-"rel": -0.0147
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "1w",
-"end": "2026-11-24",
-"rel": 0.0055
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "1w",
-"end": "2026-12-02",
-"rel": -0.0002
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "1w",
-"end": "2026-12-09",
-"rel": 0.0234
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "1w",
-"end": "2026-12-16",
-"rel": -0.0347
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "4w",
-"end": "2026-02-02",
-"rel": 0.0586
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "4w",
-"end": "2026-03-03",
-"rel": 0.0678
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "4w",
-"end": "2026-03-31",
-"rel": 0.0078
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "4w",
-"end": "2026-04-29",
-"rel": -0.0744
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "4w",
-"end": "2026-05-28",
-"rel": -0.0526
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "4w",
-"end": "2026-06-26",
-"rel": 0.0399
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "4w",
-"end": "2026-07-27",
-"rel": -0.0179
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "4w",
-"end": "2026-08-24",
-"rel": 0.0096
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "4w",
-"end": "2026-09-22",
-"rel": -0.0681
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "4w",
-"end": "2026-10-20",
-"rel": 0.0195
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "4w",
-"end": "2026-11-17",
-"rel": 0.04
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "4w",
-"end": "2026-12-16",
-"rel": -0.0075
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "3m",
-"end": "2024-03-13",
-"rel": -0.0078
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "3m",
-"end": "2024-06-12",
-"rel": -0.0643
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "3m",
-"end": "2024-09-12",
-"rel": -0.0087
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "3m",
-"end": "2024-12-11",
-"rel": -0.0988
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "3m",
-"end": "2025-03-17",
-"rel": 0.0288
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "3m",
-"end": "2025-06-16",
-"rel": -0.0488
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "3m",
-"end": "2025-09-16",
-"rel": -0.0643
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "3m",
-"end": "2025-12-15",
-"rel": -0.0342
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "3m",
-"end": "2026-03-18",
-"rel": 0.1055
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "3m",
-"end": "2026-06-17",
-"rel": -0.0455
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "3m",
-"end": "2026-09-17",
-"rel": -0.0534
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "3m",
-"end": "2026-12-16",
-"rel": 0.0346
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "6m",
-"end": "2021-06-10",
-"rel": 0.0545
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "6m",
-"end": "2021-12-08",
-"rel": -0.078
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "6m",
-"end": "2022-06-09",
-"rel": 0.1025
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "6m",
-"end": "2022-12-08",
-"rel": -0.0123
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "6m",
-"end": "2023-06-12",
-"rel": -0.1232
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "6m",
-"end": "2023-12-11",
-"rel": -0.0229
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "6m",
-"end": "2024-06-12",
-"rel": -0.0798
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "6m",
-"end": "2024-12-11",
-"rel": -0.111
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "6m",
-"end": "2025-06-16",
-"rel": -0.0164
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "6m",
-"end": "2025-12-15",
-"rel": -0.1018
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "6m",
-"end": "2026-06-17",
-"rel": 0.0694
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "6m",
-"end": "2026-12-16",
-"rel": -0.015
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "1y",
-"end": "2015-12-07",
-"rel": -0.0993
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "1y",
-"end": "2016-12-06",
-"rel": 0.0575
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "1y",
-"end": "2017-12-06",
-"rel": -0.0175
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "1y",
-"end": "2018-12-07",
-"rel": -0.1241
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "1y",
-"end": "2019-12-09",
-"rel": -0.0337
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "1y",
-"end": "2020-12-08",
-"rel": 0.0204
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "1y",
-"end": "2021-12-08",
-"rel": -0.0334
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "1y",
-"end": "2022-12-08",
-"rel": 0.0901
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "1y",
-"end": "2023-12-11",
-"rel": -0.1546
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "1y",
-"end": "2024-12-11",
-"rel": -0.2123
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "1y",
-"end": "2025-12-15",
-"rel": -0.1187
-},
-{
-"ticker": "XLB",
-"name": "Materials",
-"period": "1y",
-"end": "2026-12-16",
-"rel": 0.048
-},
-{
-"ticker": "XLC",
-"name": "Communication",
 "period": "1d",
-"end": "2026-12-01",
-"rel": 0.0066
+"end": "2026-12-17",
+"rel": -0.0218
 },
 {
-"ticker": "XLC",
-"name": "Communication",
-"period": "1d",
-"end": "2026-12-02",
-"rel": -0.0026
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "1d",
-"end": "2026-12-03",
-"rel": -0.018
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "1d",
-"end": "2026-12-04",
-"rel": 0.0095
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "1d",
-"end": "2026-12-07",
-"rel": 0.0269
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "1d",
-"end": "2026-12-08",
-"rel": 0.0125
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "1d",
-"end": "2026-12-09",
-"rel": -0.0044
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "1d",
-"end": "2026-12-10",
-"rel": 0.0131
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "1d",
-"end": "2026-12-11",
-"rel": 0.0107
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "1d",
-"end": "2026-12-14",
-"rel": -0.008
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "1d",
-"end": "2026-12-15",
-"rel": 0.005
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "1d",
-"end": "2026-12-16",
-"rel": -0.0037
-},
-{
-"ticker": "XLC",
-"name": "Communication",
+"ticker": "XLB",
+"name": "Materials",
 "period": "1w",
-"end": "2026-09-29",
-"rel": -0.0063
+"end": "2026-09-30",
+"rel": -0.0247
 },
 {
-"ticker": "XLC",
-"name": "Communication",
+"ticker": "XLB",
+"name": "Materials",
 "period": "1w",
-"end": "2026-10-06",
-"rel": -0.0179
+"end": "2026-10-07",
+"rel": -0.0134
 },
 {
-"ticker": "XLC",
-"name": "Communication",
+"ticker": "XLB",
+"name": "Materials",
 "period": "1w",
-"end": "2026-10-13",
-"rel": 0.007
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "1w",
-"end": "2026-10-20",
-"rel": -0.0071
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "1w",
-"end": "2026-10-27",
-"rel": -0.0608
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "1w",
-"end": "2026-11-03",
-"rel": -0.0008
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "1w",
-"end": "2026-11-10",
-"rel": 0.0682
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "1w",
-"end": "2026-11-17",
-"rel": 0.0001
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "1w",
-"end": "2026-11-24",
-"rel": 0.011
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "1w",
-"end": "2026-12-02",
-"rel": 0.0307
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "1w",
-"end": "2026-12-09",
-"rel": 0.0261
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "1w",
-"end": "2026-12-16",
-"rel": 0.0166
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "4w",
-"end": "2026-02-02",
-"rel": 0.0058
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "4w",
-"end": "2026-03-03",
-"rel": 0.0074
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "4w",
-"end": "2026-03-31",
-"rel": -0.0157
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "4w",
-"end": "2026-04-29",
-"rel": -0.0542
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "4w",
-"end": "2026-05-28",
-"rel": -0.0485
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "4w",
-"end": "2026-06-26",
-"rel": -0.0561
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "4w",
-"end": "2026-07-27",
-"rel": 0.0001
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "4w",
-"end": "2026-08-24",
-"rel": 0.0103
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "4w",
-"end": "2026-09-22",
-"rel": -0.0014
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "4w",
-"end": "2026-10-20",
-"rel": -0.0238
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "4w",
-"end": "2026-11-17",
-"rel": 0.0029
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "4w",
-"end": "2026-12-16",
-"rel": 0.0832
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "3m",
-"end": "2024-03-13",
-"rel": 0.0293
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "3m",
-"end": "2024-06-12",
-"rel": 0.0041
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "3m",
-"end": "2024-09-12",
-"rel": -0.0163
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "3m",
-"end": "2024-12-11",
-"rel": 0.0989
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "3m",
-"end": "2025-03-17",
-"rel": 0.0196
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "3m",
-"end": "2025-06-16",
-"rel": 0.01
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "3m",
-"end": "2025-09-16",
-"rel": 0.0403
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "3m",
-"end": "2025-12-15",
-"rel": -0.0473
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "3m",
-"end": "2026-03-18",
-"rel": 0.0037
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "3m",
-"end": "2026-06-17",
-"rel": -0.1595
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "3m",
-"end": "2026-09-17",
-"rel": -0.0003
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "3m",
-"end": "2026-12-16",
-"rel": 0.0565
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "6m",
-"end": "2021-06-10",
-"rel": 0.0355
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "6m",
-"end": "2021-12-08",
-"rel": -0.1429
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "6m",
-"end": "2022-06-09",
-"rel": -0.1022
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "6m",
-"end": "2022-12-08",
-"rel": -0.1465
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "6m",
-"end": "2023-06-12",
-"rel": 0.2001
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "6m",
-"end": "2023-12-11",
-"rel": 0.0253
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "6m",
-"end": "2024-06-12",
-"rel": 0.0355
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "6m",
-"end": "2024-12-11",
-"rel": 0.0831
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "6m",
-"end": "2025-06-16",
-"rel": 0.0305
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "6m",
-"end": "2025-12-15",
-"rel": -0.0122
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "6m",
-"end": "2026-06-17",
-"rel": -0.1519
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "6m",
-"end": "2026-12-16",
-"rel": 0.0579
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "1y",
-"end": "2019-12-09",
-"rel": 0.0084
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "1y",
-"end": "2020-12-08",
-"rel": 0.09
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "1y",
-"end": "2021-12-08",
-"rel": -0.1302
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "1y",
-"end": "2022-12-08",
-"rel": -0.2128
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "1y",
-"end": "2023-12-11",
-"rel": 0.2476
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "1y",
-"end": "2024-12-11",
-"rel": 0.1412
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "1y",
-"end": "2025-12-15",
-"rel": 0.0221
-},
-{
-"ticker": "XLC",
-"name": "Communication",
-"period": "1y",
-"end": "2026-12-16",
-"rel": -0.0888
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1d",
-"end": "2026-12-01",
-"rel": 0.0009
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1d",
-"end": "2026-12-02",
-"rel": -0.0002
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1d",
-"end": "2026-12-03",
-"rel": -0.0053
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1d",
-"end": "2026-12-04",
-"rel": 0.0082
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1d",
-"end": "2026-12-07",
-"rel": -0.0123
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1d",
-"end": "2026-12-08",
-"rel": -0.0057
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1d",
-"end": "2026-12-09",
-"rel": -0.0046
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1d",
-"end": "2026-12-10",
-"rel": 0.0092
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1d",
-"end": "2026-12-11",
-"rel": 0.0054
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1d",
-"end": "2026-12-14",
-"rel": 0.0125
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1d",
-"end": "2026-12-15",
-"rel": -0.0026
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1d",
-"end": "2026-12-16",
-"rel": -0.0139
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1w",
-"end": "2026-09-29",
-"rel": -0.0164
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1w",
-"end": "2026-10-06",
-"rel": 0.0041
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1w",
-"end": "2026-10-13",
-"rel": 0.0071
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1w",
-"end": "2026-10-20",
-"rel": 0.0395
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1w",
-"end": "2026-10-27",
-"rel": -0.0012
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1w",
-"end": "2026-11-03",
-"rel": 0.0362
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1w",
-"end": "2026-11-10",
-"rel": 0.0376
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1w",
-"end": "2026-11-17",
-"rel": -0.0093
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1w",
-"end": "2026-11-24",
+"end": "2026-10-14",
 "rel": 0.0239
 },
 {
-"ticker": "XLY",
-"name": "Discretionary",
+"ticker": "XLB",
+"name": "Materials",
 "period": "1w",
-"end": "2026-12-02",
-"rel": 0.003
+"end": "2026-10-21",
+"rel": 0.0287
 },
 {
-"ticker": "XLY",
-"name": "Discretionary",
+"ticker": "XLB",
+"name": "Materials",
 "period": "1w",
-"end": "2026-12-09",
-"rel": -0.0192
+"end": "2026-10-28",
+"rel": 0.0115
 },
 {
-"ticker": "XLY",
-"name": "Discretionary",
+"ticker": "XLB",
+"name": "Materials",
 "period": "1w",
-"end": "2026-12-16",
-"rel": 0.0105
+"end": "2026-11-04",
+"rel": 0.0465
 },
 {
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "4w",
-"end": "2026-02-02",
-"rel": 0.0127
+"ticker": "XLB",
+"name": "Materials",
+"period": "1w",
+"end": "2026-11-11",
+"rel": -0.0072
 },
 {
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "4w",
-"end": "2026-03-03",
-"rel": -0.0407
+"ticker": "XLB",
+"name": "Materials",
+"period": "1w",
+"end": "2026-11-18",
+"rel": -0.0093
 },
 {
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "4w",
-"end": "2026-03-31",
-"rel": -0.0037
+"ticker": "XLB",
+"name": "Materials",
+"period": "1w",
+"end": "2026-11-25",
+"rel": 0.0334
 },
 {
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "4w",
-"end": "2026-04-29",
-"rel": -0.022
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "4w",
-"end": "2026-05-28",
-"rel": -0.0158
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "4w",
-"end": "2026-06-26",
-"rel": -0.0297
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "4w",
-"end": "2026-07-27",
-"rel": -0.0447
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "4w",
-"end": "2026-08-24",
-"rel": 0.0343
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "4w",
-"end": "2026-09-22",
-"rel": -0.0639
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "4w",
-"end": "2026-10-20",
-"rel": 0.0338
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "4w",
-"end": "2026-11-17",
-"rel": 0.0615
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "4w",
-"end": "2026-12-16",
-"rel": 0.0174
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "3m",
-"end": "2024-03-13",
-"rel": -0.0772
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "3m",
-"end": "2024-06-12",
-"rel": -0.0579
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "3m",
-"end": "2024-09-12",
-"rel": 0.0306
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "3m",
-"end": "2024-12-11",
-"rel": 0.1499
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "3m",
-"end": "2025-03-17",
-"rel": -0.1023
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "3m",
-"end": "2025-06-16",
-"rel": 0.0235
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "3m",
-"end": "2025-09-16",
-"rel": 0.0356
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "3m",
-"end": "2025-12-15",
-"rel": -0.0272
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "3m",
-"end": "2026-03-18",
-"rel": -0.0644
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "3m",
-"end": "2026-06-17",
-"rel": -0.0767
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "3m",
-"end": "2026-09-17",
-"rel": -0.0654
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "3m",
-"end": "2026-12-16",
-"rel": 0.1045
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "6m",
-"end": "2021-06-10",
-"rel": -0.0543
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "6m",
-"end": "2021-12-08",
-"rel": 0.0905
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "6m",
-"end": "2022-06-09",
-"rel": -0.1321
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "6m",
-"end": "2022-12-08",
-"rel": -0.0606
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "6m",
-"end": "2023-06-12",
-"rel": 0.0737
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "6m",
-"end": "2023-12-11",
-"rel": -0.0097
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "6m",
-"end": "2024-06-12",
-"rel": -0.1418
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "6m",
-"end": "2024-12-11",
-"rel": 0.1932
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "6m",
-"end": "2025-06-16",
-"rel": -0.0894
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "6m",
-"end": "2025-12-15",
-"rel": 0.006
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "6m",
-"end": "2026-06-17",
-"rel": -0.1421
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "6m",
-"end": "2026-12-16",
-"rel": 0.0411
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1y",
-"end": "2015-12-07",
-"rel": 0.1252
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1y",
-"end": "2016-12-06",
-"rel": -0.0507
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1y",
-"end": "2017-12-06",
-"rel": -0.0233
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1y",
-"end": "2018-12-07",
-"rel": 0.0641
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1y",
-"end": "2019-12-09",
-"rel": -0.0187
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1y",
-"end": "2020-12-08",
-"rel": 0.105
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1y",
-"end": "2021-12-08",
-"rel": 0.0389
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1y",
-"end": "2022-12-08",
-"rel": -0.1757
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1y",
-"end": "2023-12-11",
-"rel": 0.0676
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1y",
-"end": "2024-12-11",
-"rel": 0.0406
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1y",
-"end": "2025-12-15",
-"rel": -0.0961
-},
-{
-"ticker": "XLY",
-"name": "Discretionary",
-"period": "1y",
-"end": "2026-12-16",
-"rel": -0.095
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "1d",
-"end": "2026-12-01",
-"rel": -0.0089
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "1d",
-"end": "2026-12-02",
-"rel": 0.0068
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "1d",
+"ticker": "XLB",
+"name": "Materials",
+"period": "1w",
 "end": "2026-12-03",
-"rel": -0.0111
+"rel": -0.012
 },
 {
-"ticker": "XLF",
-"name": "Financials",
-"period": "1d",
-"end": "2026-12-04",
-"rel": 0.0124
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "1d",
-"end": "2026-12-07",
-"rel": 0.006
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "1d",
-"end": "2026-12-08",
-"rel": -0.0023
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "1d",
-"end": "2026-12-09",
-"rel": -0.0036
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "1d",
+"ticker": "XLB",
+"name": "Materials",
+"period": "1w",
 "end": "2026-12-10",
-"rel": 0.0021
+"rel": 0.0013
 },
 {
-"ticker": "XLF",
-"name": "Financials",
-"period": "1d",
-"end": "2026-12-11",
-"rel": -0.0091
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "1d",
-"end": "2026-12-14",
-"rel": -0.0008
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "1d",
-"end": "2026-12-15",
-"rel": -0.0031
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "1d",
-"end": "2026-12-16",
-"rel": -0.0042
-},
-{
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "1w",
-"end": "2026-09-29",
-"rel": -0.0025
+"end": "2026-12-17",
+"rel": -0.0478
 },
 {
-"ticker": "XLF",
-"name": "Financials",
-"period": "1w",
-"end": "2026-10-06",
-"rel": -0.0195
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "1w",
-"end": "2026-10-13",
-"rel": 0.0164
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "1w",
-"end": "2026-10-20",
-"rel": 0.0279
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "1w",
-"end": "2026-10-27",
-"rel": 0.0021
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "1w",
-"end": "2026-11-03",
-"rel": 0.0433
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "1w",
-"end": "2026-11-10",
-"rel": 0.0251
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "1w",
-"end": "2026-11-17",
-"rel": 0.0024
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "1w",
-"end": "2026-11-24",
-"rel": 0.0018
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "1w",
-"end": "2026-12-02",
-"rel": -0.0083
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "1w",
-"end": "2026-12-09",
-"rel": 0.0014
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "1w",
-"end": "2026-12-16",
-"rel": -0.0145
-},
-{
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "4w",
-"end": "2026-02-02",
-"rel": -0.0343
+"end": "2026-02-03",
+"rel": 0.0858
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "4w",
-"end": "2026-03-03",
-"rel": -0.0305
+"end": "2026-03-04",
+"rel": 0.0304
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "4w",
-"end": "2026-03-31",
-"rel": 0.0105
+"end": "2026-04-01",
+"rel": 0.0172
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "4w",
-"end": "2026-04-29",
-"rel": -0.0425
+"end": "2026-04-30",
+"rel": -0.0768
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "4w",
-"end": "2026-05-28",
-"rel": -0.073
+"end": "2026-05-29",
+"rel": -0.0588
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "4w",
-"end": "2026-06-26",
-"rel": 0.08
+"end": "2026-06-29",
+"rel": 0.0121
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "4w",
-"end": "2026-07-27",
-"rel": 0.0479
+"end": "2026-07-28",
+"rel": 0.0334
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "4w",
-"end": "2026-08-24",
-"rel": -0.0094
+"end": "2026-08-25",
+"rel": -0.0101
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "4w",
-"end": "2026-09-22",
-"rel": -0.0709
+"end": "2026-09-23",
+"rel": -0.0622
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "4w",
-"end": "2026-10-20",
-"rel": 0.0224
+"end": "2026-10-21",
+"rel": 0.0138
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "4w",
-"end": "2026-11-17",
-"rel": 0.0718
+"end": "2026-11-18",
+"rel": 0.0387
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "4w",
-"end": "2026-12-16",
-"rel": -0.0188
+"end": "2026-12-17",
+"rel": -0.0242
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "3m",
-"end": "2024-03-13",
-"rel": 0.0166
+"end": "2024-03-14",
+"rel": -0.0128
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "3m",
-"end": "2024-06-12",
-"rel": -0.0572
+"end": "2024-06-13",
+"rel": -0.0636
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "3m",
-"end": "2024-09-12",
-"rel": 0.0557
+"end": "2024-09-13",
+"rel": -0.0024
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "3m",
-"end": "2024-12-11",
-"rel": 0.0363
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "3m",
-"end": "2025-03-17",
-"rel": 0.0532
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "3m",
-"end": "2025-06-16",
-"rel": -0.0328
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "3m",
-"end": "2025-09-16",
-"rel": -0.0347
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "3m",
-"end": "2025-12-15",
-"rel": -0.0042
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "3m",
-"end": "2026-03-18",
-"rel": -0.0809
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "3m",
-"end": "2026-06-17",
-"rel": -0.0139
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "3m",
-"end": "2026-09-17",
-"rel": 0.0056
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "3m",
-"end": "2026-12-16",
-"rel": 0.0397
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "6m",
-"end": "2021-06-10",
-"rel": 0.1569
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "6m",
-"end": "2021-12-08",
-"rel": -0.0594
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "6m",
-"end": "2022-06-09",
-"rel": 0.0103
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "6m",
-"end": "2022-12-08",
-"rel": 0.0413
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "6m",
-"end": "2023-06-12",
-"rel": -0.136
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "6m",
-"end": "2023-12-11",
-"rel": 0.034
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "6m",
-"end": "2024-06-12",
-"rel": -0.0477
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "6m",
-"end": "2024-12-11",
-"rel": 0.1004
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "6m",
-"end": "2025-06-16",
-"rel": 0.0242
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "6m",
-"end": "2025-12-15",
-"rel": -0.0404
-},
-{
-"ticker": "XLF",
-"name": "Financials",
-"period": "6m",
-"end": "2026-06-17",
+"end": "2024-12-12",
 "rel": -0.1033
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
+"period": "3m",
+"end": "2025-03-18",
+"rel": 0.0392
+},
+{
+"ticker": "XLB",
+"name": "Materials",
+"period": "3m",
+"end": "2025-06-17",
+"rel": -0.0595
+},
+{
+"ticker": "XLB",
+"name": "Materials",
+"period": "3m",
+"end": "2025-09-17",
+"rel": -0.0598
+},
+{
+"ticker": "XLB",
+"name": "Materials",
+"period": "3m",
+"end": "2025-12-16",
+"rel": -0.0376
+},
+{
+"ticker": "XLB",
+"name": "Materials",
+"period": "3m",
+"end": "2026-03-19",
+"rel": 0.0916
+},
+{
+"ticker": "XLB",
+"name": "Materials",
+"period": "3m",
+"end": "2026-06-18",
+"rel": -0.0477
+},
+{
+"ticker": "XLB",
+"name": "Materials",
+"period": "3m",
+"end": "2026-09-18",
+"rel": -0.0541
+},
+{
+"ticker": "XLB",
+"name": "Materials",
+"period": "3m",
+"end": "2026-12-17",
+"rel": 0.03
+},
+{
+"ticker": "XLB",
+"name": "Materials",
 "period": "6m",
-"end": "2026-12-16",
-"rel": 0.0464
+"end": "2021-06-11",
+"rel": 0.046
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
+"period": "6m",
+"end": "2021-12-09",
+"rel": -0.0783
+},
+{
+"ticker": "XLB",
+"name": "Materials",
+"period": "6m",
+"end": "2022-06-10",
+"rel": 0.0974
+},
+{
+"ticker": "XLB",
+"name": "Materials",
+"period": "6m",
+"end": "2022-12-09",
+"rel": -0.0134
+},
+{
+"ticker": "XLB",
+"name": "Materials",
+"period": "6m",
+"end": "2023-06-13",
+"rel": -0.1061
+},
+{
+"ticker": "XLB",
+"name": "Materials",
+"period": "6m",
+"end": "2023-12-12",
+"rel": -0.0385
+},
+{
+"ticker": "XLB",
+"name": "Materials",
+"period": "6m",
+"end": "2024-06-13",
+"rel": -0.0836
+},
+{
+"ticker": "XLB",
+"name": "Materials",
+"period": "6m",
+"end": "2024-12-12",
+"rel": -0.1097
+},
+{
+"ticker": "XLB",
+"name": "Materials",
+"period": "6m",
+"end": "2025-06-17",
+"rel": -0.0158
+},
+{
+"ticker": "XLB",
+"name": "Materials",
+"period": "6m",
+"end": "2025-12-16",
+"rel": -0.1011
+},
+{
+"ticker": "XLB",
+"name": "Materials",
+"period": "6m",
+"end": "2026-06-18",
+"rel": 0.0533
+},
+{
+"ticker": "XLB",
+"name": "Materials",
+"period": "6m",
+"end": "2026-12-17",
+"rel": -0.022
+},
+{
+"ticker": "XLB",
+"name": "Materials",
 "period": "1y",
-"end": "2015-12-07",
-"rel": -0.0148
+"end": "2015-12-08",
+"rel": -0.1021
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "1y",
-"end": "2016-12-06",
-"rel": 0.0966
+"end": "2016-12-07",
+"rel": 0.0746
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "1y",
-"end": "2017-12-06",
-"rel": 0.0083
+"end": "2017-12-07",
+"rel": -0.0144
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "1y",
-"end": "2018-12-07",
-"rel": -0.0991
+"end": "2018-12-10",
+"rel": -0.1264
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "1y",
-"end": "2019-12-09",
-"rel": 0.0179
+"end": "2019-12-10",
+"rel": -0.0402
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "1y",
-"end": "2020-12-08",
-"rel": -0.2279
+"end": "2020-12-09",
+"rel": 0.0379
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "1y",
-"end": "2021-12-08",
-"rel": 0.0972
+"end": "2021-12-09",
+"rel": -0.0439
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "1y",
-"end": "2022-12-08",
-"rel": 0.0462
+"end": "2022-12-09",
+"rel": 0.0866
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "1y",
-"end": "2023-12-11",
-"rel": -0.113
+"end": "2023-12-12",
+"rel": -0.1526
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "1y",
-"end": "2024-12-11",
-"rel": 0.0598
+"end": "2024-12-12",
+"rel": -0.2137
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "1y",
-"end": "2025-12-15",
-"rel": -0.0138
+"end": "2025-12-16",
+"rel": -0.117
 },
 {
-"ticker": "XLF",
-"name": "Financials",
+"ticker": "XLB",
+"name": "Materials",
 "period": "1y",
-"end": "2026-12-16",
-"rel": -0.0515
-},
-{
-"ticker": "XLP",
-"name": "Staples",
-"period": "1d",
-"end": "2026-12-01",
-"rel": -0.0159
+"end": "2026-12-17",
+"rel": 0.026
 },
 {
 "ticker": "XLP",
@@ -4090,429 +2599,1913 @@
 {
 "ticker": "XLP",
 "name": "Staples",
-"period": "1w",
-"end": "2026-09-29",
-"rel": 0.0012
+"period": "1d",
+"end": "2026-12-17",
+"rel": -0.0295
 },
 {
 "ticker": "XLP",
 "name": "Staples",
 "period": "1w",
-"end": "2026-10-06",
-"rel": -0.0201
+"end": "2026-09-30",
+"rel": -0.0155
 },
 {
 "ticker": "XLP",
 "name": "Staples",
 "period": "1w",
-"end": "2026-10-13",
-"rel": 0.0306
+"end": "2026-10-07",
+"rel": -0.0055
 },
 {
 "ticker": "XLP",
 "name": "Staples",
 "period": "1w",
-"end": "2026-10-20",
-"rel": 0.0538
+"end": "2026-10-14",
+"rel": 0.0632
 },
 {
 "ticker": "XLP",
 "name": "Staples",
 "period": "1w",
-"end": "2026-10-27",
-"rel": -0.0076
+"end": "2026-10-21",
+"rel": 0.0077
 },
 {
 "ticker": "XLP",
 "name": "Staples",
 "period": "1w",
-"end": "2026-11-03",
-"rel": 0.0405
+"end": "2026-10-28",
+"rel": -0.0021
 },
 {
 "ticker": "XLP",
 "name": "Staples",
 "period": "1w",
-"end": "2026-11-10",
-"rel": 0.0293
+"end": "2026-11-04",
+"rel": 0.0659
 },
 {
 "ticker": "XLP",
 "name": "Staples",
 "period": "1w",
-"end": "2026-11-17",
-"rel": 0.028
+"end": "2026-11-11",
+"rel": 0.0038
 },
 {
 "ticker": "XLP",
 "name": "Staples",
 "period": "1w",
-"end": "2026-11-24",
-"rel": 0.0232
+"end": "2026-11-18",
+"rel": 0.036
 },
 {
 "ticker": "XLP",
 "name": "Staples",
 "period": "1w",
+"end": "2026-11-25",
+"rel": 0.0308
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "1w",
+"end": "2026-12-03",
+"rel": -0.0379
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "1w",
+"end": "2026-12-10",
+"rel": 0.0287
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "1w",
+"end": "2026-12-17",
+"rel": -0.0431
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "4w",
+"end": "2026-02-03",
+"rel": 0.1075
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "4w",
+"end": "2026-03-04",
+"rel": 0.0214
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "4w",
+"end": "2026-04-01",
+"rel": -0.0191
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "4w",
+"end": "2026-04-30",
+"rel": -0.0618
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "4w",
+"end": "2026-05-29",
+"rel": -0.0692
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "4w",
+"end": "2026-06-29",
+"rel": 0.0426
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "4w",
+"end": "2026-07-28",
+"rel": 0.0321
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "4w",
+"end": "2026-08-25",
+"rel": -0.04
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "4w",
+"end": "2026-09-23",
+"rel": -0.046
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "4w",
+"end": "2026-10-21",
+"rel": 0.0499
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "4w",
+"end": "2026-11-18",
+"rel": 0.1022
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "4w",
+"end": "2026-12-17",
+"rel": -0.0194
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "3m",
+"end": "2024-03-14",
+"rel": -0.0419
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "3m",
+"end": "2024-06-13",
+"rel": -0.0326
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "3m",
+"end": "2024-09-13",
+"rel": 0.0615
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "3m",
+"end": "2024-12-12",
+"rel": -0.0934
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "3m",
+"end": "2025-03-18",
+"rel": 0.0455
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "3m",
+"end": "2025-06-17",
+"rel": -0.0532
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "3m",
+"end": "2025-09-17",
+"rel": -0.1032
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "3m",
+"end": "2025-12-16",
+"rel": -0.0379
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "3m",
+"end": "2026-03-19",
+"rel": 0.0674
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "3m",
+"end": "2026-06-18",
+"rel": -0.1158
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "3m",
+"end": "2026-09-18",
+"rel": -0.0217
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "3m",
+"end": "2026-12-17",
+"rel": 0.126
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "6m",
+"end": "2021-06-11",
+"rel": -0.0994
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "6m",
+"end": "2021-12-09",
+"rel": -0.0646
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "6m",
+"end": "2022-06-10",
+"rel": 0.1556
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "6m",
+"end": "2022-12-09",
+"rel": 0.0526
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "6m",
+"end": "2023-06-13",
+"rel": -0.141
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "6m",
+"end": "2023-12-12",
+"rel": -0.0895
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "6m",
+"end": "2024-06-13",
+"rel": -0.0793
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "6m",
+"end": "2024-12-12",
+"rel": -0.0365
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "6m",
+"end": "2025-06-17",
+"rel": -0.0033
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "6m",
+"end": "2025-12-16",
+"rel": -0.1446
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "6m",
+"end": "2026-06-18",
+"rel": -0.044
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "6m",
+"end": "2026-12-17",
+"rel": 0.1057
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "1y",
+"end": "2015-12-08",
+"rel": 0.0401
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "1y",
+"end": "2016-12-07",
+"rel": -0.0622
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "1y",
+"end": "2017-12-07",
+"rel": -0.0743
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "1y",
+"end": "2018-12-10",
+"rel": -0.0214
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "1y",
+"end": "2019-12-10",
+"rel": -0.0358
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "1y",
+"end": "2020-12-09",
+"rel": -0.0834
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "1y",
+"end": "2021-12-09",
+"rel": -0.1788
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "1y",
+"end": "2022-12-09",
+"rel": 0.2108
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "1y",
+"end": "2023-12-12",
+"rel": -0.2385
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "1y",
+"end": "2024-12-12",
+"rel": -0.1289
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "1y",
+"end": "2025-12-16",
+"rel": -0.1472
+},
+{
+"ticker": "XLP",
+"name": "Staples",
+"period": "1y",
+"end": "2026-12-17",
+"rel": 0.0701
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1d",
 "end": "2026-12-02",
-"rel": -0.0302
+"rel": -0.0002
 },
 {
-"ticker": "XLP",
-"name": "Staples",
-"period": "1w",
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1d",
+"end": "2026-12-03",
+"rel": -0.0053
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1d",
+"end": "2026-12-04",
+"rel": 0.0082
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1d",
+"end": "2026-12-07",
+"rel": -0.0123
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1d",
+"end": "2026-12-08",
+"rel": -0.0057
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1d",
 "end": "2026-12-09",
-"rel": 0.016
+"rel": -0.0046
 },
 {
-"ticker": "XLP",
-"name": "Staples",
-"period": "1w",
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1d",
+"end": "2026-12-10",
+"rel": 0.0092
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1d",
+"end": "2026-12-11",
+"rel": 0.0054
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1d",
+"end": "2026-12-14",
+"rel": 0.0125
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1d",
+"end": "2026-12-15",
+"rel": -0.0026
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1d",
 "end": "2026-12-16",
+"rel": -0.0139
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1d",
+"end": "2026-12-17",
+"rel": -0.015
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1w",
+"end": "2026-09-30",
+"rel": -0.0096
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1w",
+"end": "2026-10-07",
+"rel": 0.004
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1w",
+"end": "2026-10-14",
+"rel": 0.0111
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1w",
+"end": "2026-10-21",
+"rel": 0.0316
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1w",
+"end": "2026-10-28",
 "rel": -0.0007
 },
 {
-"ticker": "XLP",
-"name": "Staples",
-"period": "4w",
-"end": "2026-02-02",
-"rel": 0.0697
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1w",
+"end": "2026-11-04",
+"rel": 0.0678
 },
 {
-"ticker": "XLP",
-"name": "Staples",
-"period": "4w",
-"end": "2026-03-03",
-"rel": 0.06
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1w",
+"end": "2026-11-11",
+"rel": -0.0018
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1w",
+"end": "2026-11-18",
+"rel": 0.0242
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1w",
+"end": "2026-11-25",
+"rel": 0.0041
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1w",
+"end": "2026-12-03",
+"rel": -0.0034
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1w",
+"end": "2026-12-10",
+"rel": -0.0048
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1w",
+"end": "2026-12-17",
+"rel": -0.0134
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
 "period": "4w",
-"end": "2026-03-31",
+"end": "2026-02-03",
+"rel": 0.0031
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "4w",
+"end": "2026-03-04",
+"rel": -0.0316
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "4w",
+"end": "2026-04-01",
+"rel": -0.0137
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "4w",
+"end": "2026-04-30",
 "rel": -0.0189
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLY",
+"name": "Discretionary",
 "period": "4w",
-"end": "2026-04-29",
-"rel": -0.0827
+"end": "2026-05-29",
+"rel": -0.0313
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLY",
+"name": "Discretionary",
 "period": "4w",
-"end": "2026-05-28",
-"rel": -0.0422
+"end": "2026-06-29",
+"rel": -0.0112
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLY",
+"name": "Discretionary",
 "period": "4w",
-"end": "2026-06-26",
-"rel": 0.0417
+"end": "2026-07-28",
+"rel": -0.0394
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLY",
+"name": "Discretionary",
 "period": "4w",
-"end": "2026-07-27",
-"rel": -0.0062
+"end": "2026-08-25",
+"rel": 0.0148
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLY",
+"name": "Discretionary",
 "period": "4w",
-"end": "2026-08-24",
-"rel": -0.0085
+"end": "2026-09-23",
+"rel": -0.0648
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLY",
+"name": "Discretionary",
 "period": "4w",
-"end": "2026-09-22",
+"end": "2026-10-21",
+"rel": 0.0372
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "4w",
+"end": "2026-11-18",
+"rel": 0.0872
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "4w",
+"end": "2026-12-17",
+"rel": -0.0169
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "3m",
+"end": "2024-03-14",
+"rel": -0.0798
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "3m",
+"end": "2024-06-13",
+"rel": -0.055
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "3m",
+"end": "2024-09-13",
+"rel": 0.0337
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "3m",
+"end": "2024-12-12",
+"rel": 0.1425
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "3m",
+"end": "2025-03-18",
+"rel": -0.1049
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "3m",
+"end": "2025-06-17",
+"rel": 0.0217
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "3m",
+"end": "2025-09-17",
+"rel": 0.0445
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "3m",
+"end": "2025-12-16",
+"rel": -0.0215
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "3m",
+"end": "2026-03-19",
+"rel": -0.0733
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "3m",
+"end": "2026-06-18",
+"rel": -0.0676
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "3m",
+"end": "2026-09-18",
+"rel": -0.073
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "3m",
+"end": "2026-12-17",
+"rel": 0.0973
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "6m",
+"end": "2021-06-11",
+"rel": -0.0597
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "6m",
+"end": "2021-12-09",
+"rel": 0.0726
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "6m",
+"end": "2022-06-10",
+"rel": -0.1296
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "6m",
+"end": "2022-12-09",
+"rel": -0.0481
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "6m",
+"end": "2023-06-13",
+"rel": 0.0754
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "6m",
+"end": "2023-12-12",
+"rel": -0.0151
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "6m",
+"end": "2024-06-13",
+"rel": -0.1412
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "6m",
+"end": "2024-12-12",
+"rel": 0.1893
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "6m",
+"end": "2025-06-17",
+"rel": -0.0942
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "6m",
+"end": "2025-12-16",
+"rel": 0.0213
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "6m",
+"end": "2026-06-18",
+"rel": -0.1444
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "6m",
+"end": "2026-12-17",
+"rel": 0.0235
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1y",
+"end": "2015-12-08",
+"rel": 0.1312
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1y",
+"end": "2016-12-07",
+"rel": -0.0491
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1y",
+"end": "2017-12-07",
+"rel": -0.031
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1y",
+"end": "2018-12-10",
+"rel": 0.0634
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1y",
+"end": "2019-12-10",
+"rel": -0.018
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1y",
+"end": "2020-12-09",
+"rel": 0.1155
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1y",
+"end": "2021-12-09",
+"rel": 0.0143
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1y",
+"end": "2022-12-09",
+"rel": -0.166
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1y",
+"end": "2023-12-12",
+"rel": 0.0627
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1y",
+"end": "2024-12-12",
+"rel": 0.0379
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1y",
+"end": "2025-12-16",
+"rel": -0.0884
+},
+{
+"ticker": "XLY",
+"name": "Discretionary",
+"period": "1y",
+"end": "2026-12-17",
+"rel": -0.1167
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "1d",
+"end": "2026-12-02",
+"rel": 0.0068
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "1d",
+"end": "2026-12-03",
+"rel": -0.0111
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "1d",
+"end": "2026-12-04",
+"rel": 0.0124
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "1d",
+"end": "2026-12-07",
+"rel": 0.006
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "1d",
+"end": "2026-12-08",
+"rel": -0.0023
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "1d",
+"end": "2026-12-09",
+"rel": -0.0036
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "1d",
+"end": "2026-12-10",
+"rel": 0.0021
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "1d",
+"end": "2026-12-11",
+"rel": -0.0091
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "1d",
+"end": "2026-12-14",
+"rel": -0.0008
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "1d",
+"end": "2026-12-15",
+"rel": -0.0031
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "1d",
+"end": "2026-12-16",
+"rel": -0.0042
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "1d",
+"end": "2026-12-17",
+"rel": -0.0126
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "1w",
+"end": "2026-09-30",
+"rel": -0.0142
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "1w",
+"end": "2026-10-07",
+"rel": -0.0126
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "1w",
+"end": "2026-10-14",
+"rel": 0.0241
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "1w",
+"end": "2026-10-21",
+"rel": 0.0233
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "1w",
+"end": "2026-10-28",
+"rel": 0.0026
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "1w",
+"end": "2026-11-04",
+"rel": 0.0618
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "1w",
+"end": "2026-11-11",
+"rel": -0.0005
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "1w",
+"end": "2026-11-18",
+"rel": 0.0013
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "1w",
+"end": "2026-11-25",
+"rel": 0.0201
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "1w",
+"end": "2026-12-03",
+"rel": -0.0298
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "1w",
+"end": "2026-12-10",
+"rel": 0.0142
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "1w",
+"end": "2026-12-17",
+"rel": -0.0298
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "4w",
+"end": "2026-02-03",
+"rel": -0.049
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "4w",
+"end": "2026-03-04",
+"rel": -0.0315
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "4w",
+"end": "2026-04-01",
+"rel": 0.0059
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "4w",
+"end": "2026-04-30",
+"rel": -0.0424
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "4w",
+"end": "2026-05-29",
 "rel": -0.0632
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "4w",
-"end": "2026-10-20",
-"rel": 0.0663
+"end": "2026-06-29",
+"rel": 0.0631
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "4w",
-"end": "2026-11-17",
-"rel": 0.0899
+"end": "2026-07-28",
+"rel": 0.0724
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "4w",
-"end": "2026-12-16",
-"rel": 0.0087
+"end": "2026-08-25",
+"rel": -0.0215
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
+"period": "4w",
+"end": "2026-09-23",
+"rel": -0.0663
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "4w",
+"end": "2026-10-21",
+"rel": 0.0206
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "4w",
+"end": "2026-11-18",
+"rel": 0.0623
+},
+{
+"ticker": "XLF",
+"name": "Financials",
+"period": "4w",
+"end": "2026-12-17",
+"rel": -0.0232
+},
+{
+"ticker": "XLF",
+"name": "Financials",
 "period": "3m",
-"end": "2024-03-13",
-"rel": -0.0373
+"end": "2024-03-14",
+"rel": 0.0067
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "3m",
-"end": "2024-06-12",
-"rel": -0.0377
+"end": "2024-06-13",
+"rel": -0.0541
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "3m",
-"end": "2024-09-12",
-"rel": 0.0585
+"end": "2024-09-13",
+"rel": 0.0564
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "3m",
-"end": "2024-12-11",
-"rel": -0.1006
+"end": "2024-12-12",
+"rel": 0.0393
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "3m",
-"end": "2025-03-17",
-"rel": 0.0543
+"end": "2025-03-18",
+"rel": 0.0617
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "3m",
-"end": "2025-06-16",
-"rel": -0.0537
+"end": "2025-06-17",
+"rel": -0.0399
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "3m",
-"end": "2025-09-16",
-"rel": -0.1096
+"end": "2025-09-17",
+"rel": -0.0263
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "3m",
-"end": "2025-12-15",
-"rel": -0.0289
+"end": "2025-12-16",
+"rel": -0.019
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "3m",
-"end": "2026-03-18",
-"rel": 0.0715
+"end": "2026-03-19",
+"rel": -0.0751
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "3m",
-"end": "2026-06-17",
-"rel": -0.105
+"end": "2026-06-18",
+"rel": -0.0387
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "3m",
-"end": "2026-09-17",
-"rel": -0.0272
+"end": "2026-09-18",
+"rel": 0.0238
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "3m",
-"end": "2026-12-16",
-"rel": 0.1424
+"end": "2026-12-17",
+"rel": 0.0306
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "6m",
-"end": "2021-06-10",
-"rel": -0.0919
+"end": "2021-06-11",
+"rel": 0.1562
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "6m",
-"end": "2021-12-08",
-"rel": -0.0762
+"end": "2021-12-09",
+"rel": -0.059
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "6m",
-"end": "2022-06-09",
-"rel": 0.1434
+"end": "2022-06-10",
+"rel": -0.0002
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "6m",
-"end": "2022-12-08",
-"rel": 0.0783
+"end": "2022-12-09",
+"rel": 0.0553
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "6m",
-"end": "2023-06-12",
-"rel": -0.1369
+"end": "2023-06-13",
+"rel": -0.1432
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "6m",
-"end": "2023-12-11",
-"rel": -0.0908
+"end": "2023-12-12",
+"rel": 0.0374
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "6m",
-"end": "2024-06-12",
-"rel": -0.0802
+"end": "2024-06-13",
+"rel": -0.0536
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "6m",
-"end": "2024-12-11",
-"rel": -0.0463
+"end": "2024-12-12",
+"rel": 0.1039
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "6m",
-"end": "2025-06-16",
-"rel": 0.0047
+"end": "2025-06-17",
+"rel": 0.0263
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "6m",
-"end": "2025-12-15",
-"rel": -0.1419
+"end": "2025-12-16",
+"rel": -0.0477
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "6m",
-"end": "2026-06-17",
-"rel": -0.0296
+"end": "2026-06-18",
+"rel": -0.1202
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "6m",
-"end": "2026-12-16",
-"rel": 0.1182
+"end": "2026-12-17",
+"rel": 0.0545
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "1y",
-"end": "2015-12-07",
-"rel": 0.0406
+"end": "2015-12-08",
+"rel": -0.0322
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "1y",
-"end": "2016-12-06",
-"rel": -0.058
+"end": "2016-12-07",
+"rel": 0.1088
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "1y",
-"end": "2017-12-06",
-"rel": -0.0588
+"end": "2017-12-07",
+"rel": 0.0054
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "1y",
-"end": "2018-12-07",
-"rel": -0.0323
+"end": "2018-12-10",
+"rel": -0.1136
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "1y",
-"end": "2019-12-09",
-"rel": -0.0357
+"end": "2019-12-10",
+"rel": 0.0394
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "1y",
-"end": "2020-12-08",
-"rel": -0.0919
+"end": "2020-12-09",
+"rel": -0.2212
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "1y",
-"end": "2021-12-08",
-"rel": -0.1834
+"end": "2021-12-09",
+"rel": 0.0948
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "1y",
-"end": "2022-12-08",
-"rel": 0.2214
+"end": "2022-12-09",
+"rel": 0.0463
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "1y",
-"end": "2023-12-11",
-"rel": -0.2347
+"end": "2023-12-12",
+"rel": -0.1168
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "1y",
-"end": "2024-12-11",
-"rel": -0.1414
+"end": "2024-12-12",
+"rel": 0.0567
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "1y",
-"end": "2025-12-15",
-"rel": -0.137
+"end": "2025-12-16",
+"rel": -0.0187
 },
 {
-"ticker": "XLP",
-"name": "Staples",
+"ticker": "XLF",
+"name": "Financials",
 "period": "1y",
-"end": "2026-12-16",
-"rel": 0.098
+"end": "2026-12-17",
+"rel": -0.0621
 },
 {
-"ticker": "XLV",
-"name": "Health Care",
+"ticker": "XLC",
+"name": "Communication",
 "period": "1d",
-"end": "2026-12-01",
-"rel": -0.0221
+"end": "2026-12-02",
+"rel": -0.0026
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1d",
+"end": "2026-12-03",
+"rel": -0.018
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1d",
+"end": "2026-12-04",
+"rel": 0.0095
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1d",
+"end": "2026-12-07",
+"rel": 0.0269
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1d",
+"end": "2026-12-08",
+"rel": 0.0125
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1d",
+"end": "2026-12-09",
+"rel": -0.0044
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1d",
+"end": "2026-12-10",
+"rel": 0.0131
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1d",
+"end": "2026-12-11",
+"rel": 0.0107
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1d",
+"end": "2026-12-14",
+"rel": -0.008
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1d",
+"end": "2026-12-15",
+"rel": 0.005
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1d",
+"end": "2026-12-16",
+"rel": -0.0037
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1d",
+"end": "2026-12-17",
+"rel": -0.0116
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1w",
+"end": "2026-09-30",
+"rel": -0.0074
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1w",
+"end": "2026-10-07",
+"rel": -0.0165
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1w",
+"end": "2026-10-14",
+"rel": 0.0058
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1w",
+"end": "2026-10-21",
+"rel": -0.0212
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1w",
+"end": "2026-10-28",
+"rel": -0.0525
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1w",
+"end": "2026-11-04",
+"rel": 0.0248
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1w",
+"end": "2026-11-11",
+"rel": 0.0438
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1w",
+"end": "2026-11-18",
+"rel": 0.0112
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1w",
+"end": "2026-11-25",
+"rel": 0.0166
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1w",
+"end": "2026-12-03",
+"rel": -0.0005
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1w",
+"end": "2026-12-10",
+"rel": 0.0566
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1w",
+"end": "2026-12-17",
+"rel": -0.0076
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "4w",
+"end": "2026-02-03",
+"rel": -0.0027
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "4w",
+"end": "2026-03-04",
+"rel": 0.0153
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "4w",
+"end": "2026-04-01",
+"rel": -0.0196
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "4w",
+"end": "2026-04-30",
+"rel": -0.0494
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "4w",
+"end": "2026-05-29",
+"rel": -0.0597
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "4w",
+"end": "2026-06-29",
+"rel": -0.0471
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "4w",
+"end": "2026-07-28",
+"rel": 0.0168
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "4w",
+"end": "2026-08-25",
+"rel": -0.0018
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "4w",
+"end": "2026-09-23",
+"rel": -0.0072
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "4w",
+"end": "2026-10-21",
+"rel": -0.0388
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "4w",
+"end": "2026-11-18",
+"rel": 0.0244
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "4w",
+"end": "2026-12-17",
+"rel": 0.0677
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "3m",
+"end": "2024-03-14",
+"rel": 0.0291
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "3m",
+"end": "2024-06-13",
+"rel": -0.0068
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "3m",
+"end": "2024-09-13",
+"rel": -0.0008
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "3m",
+"end": "2024-12-12",
+"rel": 0.101
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "3m",
+"end": "2025-03-18",
+"rel": 0.0098
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "3m",
+"end": "2025-06-17",
+"rel": 0.0132
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "3m",
+"end": "2025-09-17",
+"rel": 0.0454
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "3m",
+"end": "2025-12-16",
+"rel": -0.0476
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "3m",
+"end": "2026-03-19",
+"rel": -0.0017
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "3m",
+"end": "2026-06-18",
+"rel": -0.1673
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "3m",
+"end": "2026-09-18",
+"rel": -0.0075
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "3m",
+"end": "2026-12-17",
+"rel": 0.0621
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "6m",
+"end": "2021-06-11",
+"rel": 0.0388
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "6m",
+"end": "2021-12-09",
+"rel": -0.1423
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "6m",
+"end": "2022-06-10",
+"rel": -0.0982
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "6m",
+"end": "2022-12-09",
+"rel": -0.1417
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "6m",
+"end": "2023-06-13",
+"rel": 0.185
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "6m",
+"end": "2023-12-12",
+"rel": 0.0284
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "6m",
+"end": "2024-06-13",
+"rel": 0.023
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "6m",
+"end": "2024-12-12",
+"rel": 0.1041
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "6m",
+"end": "2025-06-17",
+"rel": 0.0229
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "6m",
+"end": "2025-12-16",
+"rel": -0.008
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "6m",
+"end": "2026-06-18",
+"rel": -0.1648
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "6m",
+"end": "2026-12-17",
+"rel": 0.0559
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1y",
+"end": "2019-12-10",
+"rel": -0.0014
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1y",
+"end": "2020-12-09",
+"rel": 0.0885
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1y",
+"end": "2021-12-09",
+"rel": -0.1284
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1y",
+"end": "2022-12-09",
+"rel": -0.2052
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1y",
+"end": "2023-12-12",
+"rel": 0.2351
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1y",
+"end": "2024-12-12",
+"rel": 0.1507
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1y",
+"end": "2025-12-16",
+"rel": 0.018
+},
+{
+"ticker": "XLC",
+"name": "Communication",
+"period": "1y",
+"end": "2026-12-17",
+"rel": -0.1062
 },
 {
 "ticker": "XLV",
@@ -4594,429 +4587,429 @@
 {
 "ticker": "XLV",
 "name": "Health Care",
-"period": "1w",
-"end": "2026-09-29",
-"rel": 0.0168
+"period": "1d",
+"end": "2026-12-17",
+"rel": -0.0246
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "1w",
-"end": "2026-10-06",
-"rel": -0.0408
+"end": "2026-09-30",
+"rel": 0.0045
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "1w",
-"end": "2026-10-13",
-"rel": 0.0168
+"end": "2026-10-07",
+"rel": -0.0168
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "1w",
-"end": "2026-10-20",
-"rel": 0.0714
+"end": "2026-10-14",
+"rel": 0.0403
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "1w",
-"end": "2026-10-27",
-"rel": -0.0044
+"end": "2026-10-21",
+"rel": 0.0241
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "1w",
-"end": "2026-11-03",
-"rel": 0.0469
+"end": "2026-10-28",
+"rel": 0.0054
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "1w",
-"end": "2026-11-10",
+"end": "2026-11-04",
+"rel": 0.0624
+},
+{
+"ticker": "XLV",
+"name": "Health Care",
+"period": "1w",
+"end": "2026-11-11",
+"rel": 0.0054
+},
+{
+"ticker": "XLV",
+"name": "Health Care",
+"period": "1w",
+"end": "2026-11-18",
+"rel": -0.0022
+},
+{
+"ticker": "XLV",
+"name": "Health Care",
+"period": "1w",
+"end": "2026-11-25",
 "rel": 0.0323
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "1w",
-"end": "2026-11-17",
-"rel": 0.004
+"end": "2026-12-03",
+"rel": -0.0377
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "1w",
-"end": "2026-11-24",
-"rel": 0.0158
+"end": "2026-12-10",
+"rel": 0.0325
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "1w",
-"end": "2026-12-02",
-"rel": -0.0327
-},
-{
-"ticker": "XLV",
-"name": "Health Care",
-"period": "1w",
-"end": "2026-12-09",
-"rel": 0.0189
-},
-{
-"ticker": "XLV",
-"name": "Health Care",
-"period": "1w",
-"end": "2026-12-16",
-"rel": -0.0012
+"end": "2026-12-17",
+"rel": -0.0323
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "4w",
-"end": "2026-02-02",
-"rel": -0.0168
+"end": "2026-02-03",
+"rel": -0.0087
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "4w",
-"end": "2026-03-03",
-"rel": 0.0284
+"end": "2026-03-04",
+"rel": 0.0255
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "4w",
-"end": "2026-03-31",
-"rel": -0.0193
+"end": "2026-04-01",
+"rel": -0.0145
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "4w",
-"end": "2026-04-29",
-"rel": -0.1199
+"end": "2026-04-30",
+"rel": -0.1086
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "4w",
-"end": "2026-05-28",
-"rel": -0.0042
+"end": "2026-05-29",
+"rel": -0.0288
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "4w",
-"end": "2026-06-26",
-"rel": 0.0988
+"end": "2026-06-29",
+"rel": 0.0981
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "4w",
-"end": "2026-07-27",
-"rel": 0.0052
+"end": "2026-07-28",
+"rel": 0.0408
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "4w",
-"end": "2026-08-24",
-"rel": 0.0362
+"end": "2026-08-25",
+"rel": 0.0142
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "4w",
-"end": "2026-09-22",
-"rel": -0.0393
+"end": "2026-09-23",
+"rel": -0.0383
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "4w",
-"end": "2026-10-20",
-"rel": 0.064
+"end": "2026-10-21",
+"rel": 0.0532
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "4w",
-"end": "2026-11-17",
-"rel": 0.0777
+"end": "2026-11-18",
+"rel": 0.0679
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "4w",
-"end": "2026-12-16",
-"rel": 0.0015
+"end": "2026-12-17",
+"rel": -0.0033
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "3m",
-"end": "2024-03-13",
-"rel": -0.0147
+"end": "2024-03-14",
+"rel": -0.0161
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "3m",
-"end": "2024-06-12",
-"rel": -0.0517
+"end": "2024-06-13",
+"rel": -0.0531
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "3m",
-"end": "2024-09-12",
-"rel": 0.0351
+"end": "2024-09-13",
+"rel": 0.0349
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "3m",
-"end": "2024-12-11",
-"rel": -0.1744
+"end": "2024-12-12",
+"rel": -0.1722
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "3m",
-"end": "2025-03-17",
-"rel": 0.1005
+"end": "2025-03-18",
+"rel": 0.1146
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "3m",
-"end": "2025-06-16",
-"rel": -0.1376
+"end": "2025-06-17",
+"rel": -0.1558
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "3m",
-"end": "2025-09-16",
-"rel": -0.0845
+"end": "2025-09-17",
+"rel": -0.0736
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "3m",
-"end": "2025-12-15",
-"rel": 0.1109
+"end": "2025-12-16",
+"rel": 0.0954
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "3m",
-"end": "2026-03-18",
-"rel": -0.0279
+"end": "2026-03-19",
+"rel": -0.0191
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "3m",
-"end": "2026-06-17",
-"rel": -0.0948
+"end": "2026-06-18",
+"rel": -0.1146
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "3m",
-"end": "2026-09-17",
-"rel": 0.0932
-},
-{
-"ticker": "XLV",
-"name": "Health Care",
-"period": "3m",
-"end": "2026-12-16",
-"rel": 0.1335
-},
-{
-"ticker": "XLV",
-"name": "Health Care",
-"period": "6m",
-"end": "2021-06-10",
-"rel": -0.0315
-},
-{
-"ticker": "XLV",
-"name": "Health Care",
-"period": "6m",
-"end": "2021-12-08",
-"rel": -0.041
-},
-{
-"ticker": "XLV",
-"name": "Health Care",
-"period": "6m",
-"end": "2022-06-09",
-"rel": 0.0992
-},
-{
-"ticker": "XLV",
-"name": "Health Care",
-"period": "6m",
-"end": "2022-12-08",
+"end": "2026-09-18",
 "rel": 0.1095
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
-"period": "6m",
-"end": "2023-06-12",
-"rel": -0.16
+"period": "3m",
+"end": "2026-12-17",
+"rel": 0.1159
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "6m",
-"end": "2023-12-11",
-"rel": -0.0487
+"end": "2021-06-11",
+"rel": -0.0479
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "6m",
-"end": "2024-06-12",
-"rel": -0.0727
+"end": "2021-12-09",
+"rel": -0.0214
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "6m",
-"end": "2024-12-11",
-"rel": -0.1485
+"end": "2022-06-10",
+"rel": 0.1009
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "6m",
-"end": "2025-06-16",
-"rel": -0.0357
+"end": "2022-12-09",
+"rel": 0.0911
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "6m",
-"end": "2025-12-15",
-"rel": 0.025
+"end": "2023-06-13",
+"rel": -0.1586
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "6m",
-"end": "2026-06-17",
-"rel": -0.1211
+"end": "2023-12-12",
+"rel": -0.0473
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "6m",
-"end": "2026-12-16",
-"rel": 0.2354
+"end": "2024-06-13",
+"rel": -0.0753
+},
+{
+"ticker": "XLV",
+"name": "Health Care",
+"period": "6m",
+"end": "2024-12-12",
+"rel": -0.1474
+},
+{
+"ticker": "XLV",
+"name": "Health Care",
+"period": "6m",
+"end": "2025-06-17",
+"rel": -0.0406
+},
+{
+"ticker": "XLV",
+"name": "Health Care",
+"period": "6m",
+"end": "2025-12-16",
+"rel": 0.0225
+},
+{
+"ticker": "XLV",
+"name": "Health Care",
+"period": "6m",
+"end": "2026-06-18",
+"rel": -0.1313
+},
+{
+"ticker": "XLV",
+"name": "Health Care",
+"period": "6m",
+"end": "2026-12-17",
+"rel": 0.2346
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "1y",
-"end": "2015-12-07",
-"rel": 0.0002
+"end": "2015-12-08",
+"rel": -0.0011
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "1y",
-"end": "2016-12-06",
-"rel": -0.1124
+"end": "2016-12-07",
+"rel": -0.1447
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "1y",
-"end": "2017-12-06",
-"rel": 0.0059
+"end": "2017-12-07",
+"rel": 0.0287
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "1y",
-"end": "2018-12-07",
-"rel": 0.1007
+"end": "2018-12-10",
+"rel": 0.106
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "1y",
-"end": "2019-12-09",
-"rel": -0.095
+"end": "2019-12-10",
+"rel": -0.0932
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "1y",
-"end": "2020-12-08",
-"rel": -0.0448
+"end": "2020-12-09",
+"rel": -0.0419
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "1y",
-"end": "2021-12-08",
-"rel": -0.0811
+"end": "2021-12-09",
+"rel": -0.077
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "1y",
-"end": "2022-12-08",
-"rel": 0.2039
+"end": "2022-12-09",
+"rel": 0.1885
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "1y",
-"end": "2023-12-11",
-"rel": -0.2176
+"end": "2023-12-12",
+"rel": -0.2152
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "1y",
-"end": "2024-12-11",
-"rel": -0.2465
+"end": "2024-12-12",
+"rel": -0.2469
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "1y",
-"end": "2025-12-15",
-"rel": -0.0164
+"end": "2025-12-16",
+"rel": -0.0249
 },
 {
 "ticker": "XLV",
 "name": "Health Care",
 "period": "1y",
-"end": "2026-12-16",
-"rel": 0.1149
-},
-{
-"ticker": "XLRE",
-"name": "Real Estate",
-"period": "1d",
-"end": "2026-12-01",
-"rel": -0.0113
+"end": "2026-12-17",
+"rel": 0.1027
 },
 {
 "ticker": "XLRE",
@@ -5098,414 +5091,421 @@
 {
 "ticker": "XLRE",
 "name": "Real Estate",
-"period": "1w",
-"end": "2026-09-29",
-"rel": -0.0154
+"period": "1d",
+"end": "2026-12-17",
+"rel": -0.0226
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "1w",
-"end": "2026-10-06",
-"rel": -0.0253
+"end": "2026-09-30",
+"rel": -0.0155
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "1w",
-"end": "2026-10-13",
-"rel": 0.0191
+"end": "2026-10-07",
+"rel": -0.0274
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "1w",
-"end": "2026-10-20",
-"rel": 0.0247
+"end": "2026-10-14",
+"rel": 0.0325
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "1w",
-"end": "2026-10-27",
-"rel": 0.0006
+"end": "2026-10-21",
+"rel": 0.0092
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "1w",
-"end": "2026-11-03",
-"rel": 0.0489
+"end": "2026-10-28",
+"rel": 0.0027
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "1w",
-"end": "2026-11-10",
-"rel": 0.0267
+"end": "2026-11-04",
+"rel": 0.0781
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "1w",
-"end": "2026-11-17",
-"rel": 0.0011
+"end": "2026-11-11",
+"rel": -0.0026
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "1w",
-"end": "2026-11-24",
-"rel": 0.0157
+"end": "2026-11-18",
+"rel": 0.0172
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "1w",
-"end": "2026-12-02",
-"rel": -0.0203
+"end": "2026-11-25",
+"rel": 0.024
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "1w",
-"end": "2026-12-09",
-"rel": 0.0285
+"end": "2026-12-03",
+"rel": -0.0307
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "1w",
-"end": "2026-12-16",
-"rel": 0.0295
+"end": "2026-12-10",
+"rel": 0.0364
+},
+{
+"ticker": "XLRE",
+"name": "Real Estate",
+"period": "1w",
+"end": "2026-12-17",
+"rel": -0.0027
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "4w",
-"end": "2026-02-02",
-"rel": -0.0036
+"end": "2026-02-03",
+"rel": 0.0068
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "4w",
-"end": "2026-03-03",
-"rel": 0.0886
+"end": "2026-03-04",
+"rel": 0.0787
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "4w",
-"end": "2026-03-31",
-"rel": -0.0179
+"end": "2026-04-01",
+"rel": -0.0169
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "4w",
-"end": "2026-04-29",
-"rel": -0.0253
+"end": "2026-04-30",
+"rel": -0.0125
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "4w",
-"end": "2026-05-28",
-"rel": -0.0428
+"end": "2026-05-29",
+"rel": -0.0619
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "4w",
-"end": "2026-06-26",
-"rel": 0.0591
+"end": "2026-06-29",
+"rel": 0.048
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "4w",
-"end": "2026-07-27",
-"rel": -0.0024
+"end": "2026-07-28",
+"rel": 0.0245
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "4w",
-"end": "2026-08-24",
-"rel": -0.0424
+"end": "2026-08-25",
+"rel": -0.0479
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "4w",
-"end": "2026-09-22",
-"rel": -0.07
+"end": "2026-09-23",
+"rel": -0.0748
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "4w",
-"end": "2026-10-20",
-"rel": 0.0028
+"end": "2026-10-21",
+"rel": -0.0016
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "4w",
-"end": "2026-11-17",
-"rel": 0.0762
+"end": "2026-11-18",
+"rel": 0.0926
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "4w",
-"end": "2026-12-16",
-"rel": 0.0534
+"end": "2026-12-17",
+"rel": 0.0288
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "3m",
-"end": "2024-03-13",
-"rel": -0.0685
+"end": "2024-03-14",
+"rel": -0.0758
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "3m",
-"end": "2024-06-12",
-"rel": -0.0789
+"end": "2024-06-13",
+"rel": -0.0643
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "3m",
-"end": "2024-09-12",
-"rel": 0.1476
+"end": "2024-09-13",
+"rel": 0.1468
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "3m",
-"end": "2024-12-11",
-"rel": -0.1243
+"end": "2024-12-12",
+"rel": -0.1206
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "3m",
-"end": "2025-03-17",
-"rel": 0.0538
+"end": "2025-03-18",
+"rel": 0.0537
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "3m",
-"end": "2025-06-16",
-"rel": -0.0654
+"end": "2025-06-17",
+"rel": -0.0657
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "3m",
-"end": "2025-09-16",
-"rel": -0.0864
+"end": "2025-09-17",
+"rel": -0.0909
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "3m",
-"end": "2025-12-15",
-"rel": -0.054
+"end": "2025-12-16",
+"rel": -0.0606
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "3m",
-"end": "2026-03-18",
-"rel": 0.0638
+"end": "2026-03-19",
+"rel": 0.0703
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "3m",
-"end": "2026-06-17",
-"rel": -0.0699
+"end": "2026-06-18",
+"rel": -0.0845
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "3m",
-"end": "2026-09-17",
-"rel": -0.0467
+"end": "2026-09-18",
+"rel": -0.0444
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "3m",
-"end": "2026-12-16",
-"rel": 0.1125
+"end": "2026-12-17",
+"rel": 0.1042
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "6m",
-"end": "2021-06-10",
-"rel": 0.1187
+"end": "2021-06-11",
+"rel": 0.11
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "6m",
-"end": "2021-12-08",
-"rel": -0.0185
+"end": "2021-12-09",
+"rel": -0.0161
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "6m",
-"end": "2022-06-09",
-"rel": 0.0022
+"end": "2022-06-10",
+"rel": 0.0119
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "6m",
-"end": "2022-12-08",
-"rel": -0.0696
+"end": "2022-12-09",
+"rel": -0.0711
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "6m",
-"end": "2023-06-12",
-"rel": -0.1194
+"end": "2023-06-13",
+"rel": -0.1258
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "6m",
-"end": "2023-12-11",
-"rel": -0.0295
+"end": "2023-12-12",
+"rel": -0.0352
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "6m",
-"end": "2024-06-12",
-"rel": -0.1552
+"end": "2024-06-13",
+"rel": -0.1468
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "6m",
-"end": "2024-12-11",
-"rel": 0.0137
+"end": "2024-12-12",
+"rel": 0.0153
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "6m",
-"end": "2025-06-16",
-"rel": -0.0075
+"end": "2025-06-17",
+"rel": -0.0074
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "6m",
-"end": "2025-12-15",
-"rel": -0.144
+"end": "2025-12-16",
+"rel": -0.1554
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "6m",
-"end": "2026-06-17",
-"rel": -0.0008
+"end": "2026-06-18",
+"rel": -0.0083
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "6m",
-"end": "2026-12-16",
-"rel": 0.0681
+"end": "2026-12-17",
+"rel": 0.0601
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "1y",
-"end": "2016-12-06",
-"rel": -0.0666
+"end": "2016-12-07",
+"rel": -0.0704
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "1y",
-"end": "2017-12-06",
-"rel": -0.0744
+"end": "2017-12-07",
+"rel": -0.0814
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "1y",
-"end": "2018-12-07",
-"rel": 0.0474
+"end": "2018-12-10",
+"rel": 0.0404
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "1y",
-"end": "2019-12-09",
-"rel": -0.0419
+"end": "2019-12-10",
+"rel": -0.042
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "1y",
-"end": "2020-12-08",
-"rel": -0.2173
+"end": "2020-12-09",
+"rel": -0.2101
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "1y",
-"end": "2021-12-08",
-"rel": 0.1089
+"end": "2021-12-09",
+"rel": 0.1011
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "1y",
-"end": "2022-12-08",
-"rel": -0.0578
+"end": "2022-12-09",
+"rel": -0.0486
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "1y",
-"end": "2023-12-11",
-"rel": -0.1572
+"end": "2023-12-12",
+"rel": -0.1697
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "1y",
-"end": "2024-12-11",
-"rel": -0.1612
+"end": "2024-12-12",
+"rel": -0.1489
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "1y",
-"end": "2025-12-15",
-"rel": -0.1512
+"end": "2025-12-16",
+"rel": -0.1619
 },
 {
 "ticker": "XLRE",
 "name": "Real Estate",
 "period": "1y",
-"end": "2026-12-16",
-"rel": 0.0737
+"end": "2026-12-17",
+"rel": 0.0581
 }
 ]
