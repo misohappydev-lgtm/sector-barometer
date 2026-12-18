@@ -47,15 +47,15 @@
 "mood_1y": "on",
 "risk_gap_1y": 0.0581,
 "risk_best_1y": "Cash",
-"mmf_week_end": "2026-12-09",
-"mmf_total_bn": 8090.8,
-"mmf_change_1w_bn": 15.18,
-"mmf_change_4w_bn": 74.8,
-"mmf_change_13w_bn": 111.8,
-"mmf_change_26w_bn": 201.8,
-"mmf_change_1y_bn": 435.8,
+"mmf_week_end": "2026-12-16",
+"mmf_total_bn": 8067.6,
+"mmf_change_1w_bn": -23.22,
+"mmf_change_4w_bn": 87.6,
+"mmf_change_13w_bn": 94.6,
+"mmf_change_26w_bn": 193.6,
+"mmf_change_1y_bn": 412.6,
 "mmf_change_1y_since": "2025-12-10",
-"mmf_weeks": 52,
+"mmf_weeks": 53,
 "insight_mood": "Mixed: the 4-week and 3-month readings disagree, so the market is between moods. Leadership is mostly growth/cyclical (Communication, Real Estate, Industrials). The S&P 500 is 7% below its high (pullback)."
 }
 ]
