@@ -3,77 +3,77 @@
 "kind": "strong",
 "ticker": "XLC",
 "name": "Communication",
-"score": 78,
-"reason": "Beat the S&P 500 on all three timeframes (+6.9% over 3 months); 6-month trend rising (+7.8% vs the market); valuation cheap (P/E higher than 24% of its own history)."
+"score": 77,
+"reason": "Beat the S&P 500 on all three timeframes (+8.0% over 3 months); 6-month trend rising (+9.4% vs the market); valuation cheap (P/E higher than 24% of its own history)."
 },
 {
 "kind": "strong",
-"ticker": "XLI",
-"name": "Industrials",
-"score": 45,
-"reason": "Ahead over 4 weeks, 3 months, behind over 1 week; 6-month trend falling (-6.1% vs the market); pricey dip, 10% below its high; valuation expensive (P/E higher than 88% of its own history)."
+"ticker": "XLRE",
+"name": "Real Estate",
+"score": 68,
+"reason": "Ahead over 4 weeks, 3 months, behind over 1 week; 6-month trend rising (+1.4% vs the market); valuation fair (P/E higher than 64% of its own history)."
 },
 {
-"kind": "dip",
+"kind": "strong",
 "ticker": "XLE",
 "name": "Energy",
-"score": 52,
-"reason": "Ahead over 3 months, behind over 1 week, 4 weeks; 6-month trend rising (+12.3% vs the market); on sale, 13% below its high; valuation fair (P/E higher than 49% of its own history)."
+"score": 64,
+"reason": "Beat the S&P 500 on all three timeframes (+3.4% over 3 months); 6-month trend rising (+15.5% vs the market); on sale, 12% below its high; valuation fair (P/E higher than 49% of its own history)."
 },
 {
 "kind": "turning",
 "ticker": "XLK",
 "name": "Tech",
-"score": 43,
-"reason": "Ahead over 1 week, 4 weeks, behind over 3 months; 6-month trend falling (-8.5% vs the market); pricey dip, 16% below its high; valuation expensive (P/E higher than 72% of its own history)."
+"score": 36,
+"reason": "Ahead over 1 week, 4 weeks, behind over 3 months; 6-month trend falling (-9.3% vs the market); pricey dip, 17% below its high; valuation expensive (P/E higher than 72% of its own history)."
 },
 {
 "kind": "story",
 "ticker": "1y",
 "name": "Past year",
 "score": 0,
-"reason": "Risk-on, S&P 500 +9.7%. Best vs the S&P 500: Energy (+32.4%) and Tech (+10.2%); worst: Discretionary (-12.6%) and Communication (-9.2%)."
+"reason": "Risk-on, S&P 500 +9.1%. Best vs the S&P 500: Energy (+35.2%) and Health Care (+9.3%); worst: Discretionary (-10.9%) and Communication (-7.5%)."
 },
 {
 "kind": "story",
 "ticker": "6m",
 "name": "Past 6 months",
 "score": 0,
-"reason": "Risk-off, S&P 500 +0.3%. Best vs the S&P 500: Health Care (+17.6%) and Energy (+12.3%); worst: Tech (-8.5%) and Industrials (-6.1%)."
+"reason": "Risk-off, S&P 500 +0.7%. Best vs the S&P 500: Health Care (+17.4%) and Energy (+15.6%); worst: Tech (-9.4%) and Industrials (-6.6%)."
 },
 {
 "kind": "story",
 "ticker": "3m",
 "name": "Past 3 months",
 "score": 0,
-"reason": "Risk-off, S&P 500 -5.1%. Best vs the S&P 500: Utilities (+11.7%) and Staples (+11.7%); worst: Tech (-8.9%) and Materials (+2.6%)."
+"reason": "Risk-off, S&P 500 -4.0%. Best vs the S&P 500: Utilities (+14.0%) and Staples (+12.3%); worst: Tech (-10.4%) and Materials (+2.9%)."
 },
 {
 "kind": "story",
 "ticker": "4w",
 "name": "Past 4 weeks",
 "score": 0,
-"reason": "Risk-on, S&P 500 +6.4%. Best vs the S&P 500: Communication (+9.2%) and Tech (+6.9%); worst: Staples (-8.9%) and Energy (-5.7%)."
+"reason": "Risk-on, S&P 500 +2.0%. Best vs the S&P 500: Communication (+10.9%) and Real Estate (+3.1%); worst: Staples (-3.2%) and Materials (-2.4%)."
 },
 {
 "kind": "story",
 "ticker": "1w",
 "name": "This week",
 "score": 0,
-"reason": "Risk-on, S&P 500 +5.2%. Best vs the S&P 500: Tech (+5.0%) and Communication (+1.0%); worst: Staples (-6.2%) and Health Care (-5.0%)."
+"reason": "Risk-on, S&P 500 +7.0%. Best vs the S&P 500: Tech (+2.9%) and Energy (+1.7%); worst: Staples (-5.5%) and Health Care (-4.4%)."
 },
 {
 "kind": "story",
 "ticker": "1d",
 "name": "Today",
 "score": 0,
-"reason": "Risk-on, S&P 500 +0.6%. Best vs the S&P 500: Energy (+0.9%) and Communication (+0.9%); worst: Staples (-1.7%) and Discretionary (-0.4%)."
+"reason": "Risk-on, S&P 500 +0.4%. Best vs the S&P 500: Energy (+1.2%) and Real Estate (+1.2%); worst: Tech (-1.5%) and Discretionary (+0.3%)."
 },
 {
 "kind": "takeaway",
 "ticker": "all",
 "name": "What it adds up to",
 "score": 0,
-"reason": "The mood turned risk-off somewhere between the past year and the past 6 months view, though the latest days show a bounce. Steady leaders across the longer views: Health Care. Newer leaders (strong lately, not over the year): Communication, Industrials. Fading former leaders: Energy, Health Care."
+"reason": "The mood turned risk-off somewhere between the past year and the past 6 months view, though the latest days show a bounce. Newer leaders (strong lately, not over the year): Communication, Real Estate, Industrials. Fading former leaders: Health Care, Staples."
 }
 ]
