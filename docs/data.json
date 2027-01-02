@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:43+00:00",
+ "updated": "2027-01-02T02:41+00:00",
  "as_of": "2026-12-31",
  "sample": false,
  "safe_havens": {
@@ -7187,7 +7187,7 @@
    ],
    "ticker": "XLC",
    "name": "Communication Services",
-   "pe": 16.460897,
+   "pe": 18.095678,
    "rotation": {
     "ret_1d": -0.0051,
     "rel_1d": 0.0034,
@@ -7919,7 +7919,7 @@
    ],
    "ticker": "XLRE",
    "name": "Real Estate",
-   "pe": 30.524855,
+   "pe": 29.180593,
    "rotation": {
     "ret_1d": -0.0133,
     "rel_1d": -0.0048,
